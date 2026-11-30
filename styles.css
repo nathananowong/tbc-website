@@ -2070,25 +2070,63 @@ body.prysm-body .events-footer {
   margin-right: auto;
 }
 
-/* LifePak. Still-life size, row inset, and the smaller label size from the phone mock. */
+/* LifePak. Scoped to this page so Prysm iO and the shared chrome stay as they are. */
 
-.lifepak-page .prysm-arrow {
-  margin-left: 0;
-  margin-right: 0;
+.lifepak-page {
+  padding-top: 130px;
+}
+
+.lifepak-page .prysm-hero {
+  padding: 0 46px;
+  text-align: left;
+}
+
+.lifepak-page .prysm-hero h1 {
+  text-align: center;
+}
+
+.lifepak-subhead {
+  margin: 28px 0 0;
+  font-size: 14px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.lifepak-lead {
+  margin: 14px 0 0;
+  max-width: 294px;
+  font-size: 11.25px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 18px;
+  color: #545450;
 }
 
 .lifepak-still {
   display: block;
   width: 155px;
   height: auto;
-  margin: 45px auto 0;
+  margin: 50px auto 0;
   object-fit: contain;
 }
 
-.lifepak-page .prysm-love {
-  margin-top: 45px;
+.lifepak-page .prysm-love,
+.lifepak-page .lifepak-who {
+  margin-top: 48px;
   margin-left: 40px;
   margin-right: 40px;
+}
+
+.lifepak-page .lifepak-who {
+  margin-top: 72px;
+}
+
+.lifepak-page .prysm-block h2 {
+  margin-bottom: 28px;
 }
 
 .lifepak-page .prysm-acc-row {
@@ -2101,8 +2139,169 @@ body.prysm-body .events-footer {
   font-size: 12.5px;
 }
 
+.lifepak-page .prysm-panel {
+  padding: 10px 0 20px;
+}
+
+.lifepak-page .prysm-photo {
+  margin-top: 2px;
+}
+
+.lifepak-page .prysm-panel .prysm-bullets,
+.lifepak-page .lifepak-copy,
+.lifepak-page .lifepak-cols,
+.lifepak-page .lifepak-note {
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 17.5px;
+  color: #545450;
+}
+
+.lifepak-page .prysm-panel .prysm-bullets {
+  margin-top: 16px;
+  padding: 0 4px 0 18px;
+}
+
+.lifepak-page .prysm-panel .prysm-bullets li + li {
+  margin-top: 14px;
+}
+
+.lifepak-page .prysm-panel .prysm-bullets li::marker {
+  color: #545450;
+}
+
+.lifepak-page .prysm-panel strong {
+  font-weight: 700;
+  color: #2a2926;
+}
+
+.lifepak-copy {
+  margin: 14px 4px 0;
+}
+
+.lifepak-copy + .lifepak-copy {
+  margin-top: 14px;
+}
+
+.lifepak-key {
+  margin-bottom: 0;
+}
+
+.lifepak-equivalence {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 14px 0 2px;
+}
+
+.lifepak-note {
+  margin: 12px 4px 2px;
+}
+
+.lifepak-note a {
+  color: #545450;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.lifepak-note a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.lifepak-cols {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+  column-gap: 36px;
+  margin: 20px 0 4px;
+}
+
+.lifepak-cols ul {
+  margin: 0;
+  padding: 0 0 0 16px;
+  list-style: disc;
+}
+
+.lifepak-cols li + li {
+  margin-top: 9px;
+}
+
+.lifepak-cols li::marker {
+  color: #545450;
+}
+
+.lifepak-systems {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 276px;
+  margin: 22px auto 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lifepak-systems li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 92px;
+  margin: 0 0 12px;
+  text-align: center;
+}
+
+.lifepak-systems img {
+  display: block;
+  width: 52px;
+  height: 52px;
+}
+
+.lifepak-systems span {
+  margin-top: 6px;
+  font-size: 10.5px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 13px;
+  color: #2c2b29;
+}
+
+.lifepak-page .lifepak-sources {
+  margin-top: 6px;
+  padding: 0 2px 0 2px;
+  max-width: 100%;
+}
+
+.lifepak-source {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+  color: inherit;
+}
+
+.lifepak-page .lifepak-source .prysm-dl-text {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.lifepak-page .lifepak-source .prysm-dl-title {
+  min-width: 0;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.lifepak-page sup {
+  font-size: 0.65em;
+  line-height: 0;
+  position: relative;
+  top: -0.45em;
+}
+
 .lifepak-page .prysm-cta {
-  margin-top: 66px;
+  margin-top: 61px;
 }
 
 /* Logged-in longevity page. Scoped so the preview stage stays centered. */
