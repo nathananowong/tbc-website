@@ -2070,6 +2070,53 @@ body.prysm-body .events-footer {
   margin-right: auto;
 }
 
+/* How to improve my Prysm Score. Scoped to this panel so LifePak, the footer, and other pages stay unchanged. */
+
+.prysm-panel.prysm-improve {
+  padding-bottom: 30px;
+}
+
+.prysm-improve .prysm-habits {
+  margin: 36px 0 2px;
+  text-align: center;
+}
+
+.prysm-improve .prysm-habit + .prysm-habit {
+  margin-top: 30px;
+}
+
+.prysm-improve .prysm-habit-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
+
+.prysm-improve .prysm-habit-icon {
+  display: block;
+  flex: none;
+  width: auto;
+  height: 20px;
+  color: var(--ink);
+}
+
+.prysm-improve .prysm-habit-text {
+  margin: 8px 0 0;
+  color: #3c3b39;
+  font-size: 12.5px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: -0.015em;
+  line-height: 18px;
+}
+
 /* LifePak. Scoped to this page so Prysm iO and the shared chrome stay as they are. */
 
 .lifepak-page {
