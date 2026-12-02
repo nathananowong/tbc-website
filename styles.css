@@ -2138,15 +2138,15 @@ body.prysm-body .events-footer {
   line-height: 18px;
 }
 
-/* LifePak. Scoped to this page so Prysm iO and the shared chrome stay as they are. */
+/* LifePak. Scoped to this page so Prysm iO, the header, and the footer stay as they are. */
 
 .lifepak-page {
-  padding-top: 130px;
+  padding: 52px 0 40px;
 }
 
 .lifepak-page .prysm-hero {
-  padding: 0 46px;
-  text-align: left;
+  padding: 0 49px;
+  text-align: center;
 }
 
 .lifepak-page .prysm-hero h1 {
@@ -2154,7 +2154,7 @@ body.prysm-body .events-footer {
 }
 
 .lifepak-subhead {
-  margin: 28px 0 0;
+  margin: 30px 0 0;
   font-size: 14px;
   font-weight: 700;
   font-style: normal;
@@ -2164,9 +2164,9 @@ body.prysm-body .events-footer {
 }
 
 .lifepak-lead {
-  margin: 14px 0 0;
-  max-width: 294px;
-  font-size: 11.25px;
+  margin: 12px 0 0;
+  max-width: none;
+  font-size: 11px;
   font-weight: 400;
   font-style: normal;
   letter-spacing: 0;
@@ -2176,25 +2176,121 @@ body.prysm-body .events-footer {
 
 .lifepak-still {
   display: block;
-  width: 155px;
+  width: 156px;
   height: auto;
-  margin: 50px auto 0;
+  margin: 49px auto 0;
   object-fit: contain;
 }
 
-.lifepak-page .prysm-love,
-.lifepak-page .lifepak-who {
-  margin-top: 48px;
-  margin-left: 40px;
-  margin-right: 40px;
+.lifepak-rule {
+  display: block;
+  height: 1px;
+  margin: 51px 40px 0;
+  padding: 0;
+  border: 0;
+  background: var(--ink);
 }
 
-.lifepak-page .lifepak-who {
-  margin-top: 72px;
+.lifepak-block {
+  margin: 41px 40px 0;
 }
 
-.lifepak-page .prysm-block h2 {
-  margin-bottom: 28px;
+.lifepak-block h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--ink);
+}
+
+.lifepak-designed {
+  margin-top: 41px;
+}
+
+.lifepak-page .prysm-bullets {
+  border: 0;
+  margin: 23px 0 0;
+  padding: 0 0 0 22px;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 18px;
+  color: #545450;
+}
+
+.lifepak-designed .prysm-bullets {
+  margin-top: 27px;
+  padding-right: 22px;
+}
+
+.lifepak-page .prysm-bullets li + li {
+  margin-top: 18px;
+}
+
+.lifepak-page .prysm-bullets li::marker {
+  color: #545450;
+}
+
+.lifepak-page .prysm-bullets strong {
+  font-weight: 700;
+  color: #2a2926;
+}
+
+.lifepak-study {
+  margin: 39px 0 0 14px;
+  max-width: 280px;
+  font-size: 10.5px;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0;
+  line-height: 11px;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 1px;
+  color: #545450;
+}
+
+.lifepak-systems {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 276px;
+  margin: 43px auto 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lifepak-systems li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 92px;
+  margin: 0 0 14px;
+  text-align: center;
+}
+
+.lifepak-systems img {
+  display: block;
+  width: 54px;
+  height: 54px;
+}
+
+.lifepak-systems span {
+  margin-top: 6px;
+  font-size: 10.5px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 12px;
+  color: #2c2b29;
+}
+
+.lifepak-page .prysm-acc-group {
+  margin: 48px 40px 0;
 }
 
 .lifepak-page .prysm-acc-row {
@@ -2204,74 +2300,94 @@ body.prysm-body .events-footer {
 }
 
 .lifepak-page .prysm-q {
-  font-size: 12.5px;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--ink);
 }
 
 .lifepak-page .prysm-panel {
-  padding: 10px 0 20px;
+  padding: 0 0 36px;
 }
 
 .lifepak-page .prysm-photo {
-  margin-top: 2px;
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 6px 0 0;
 }
 
-.lifepak-page .prysm-panel .prysm-bullets,
-.lifepak-page .lifepak-copy,
-.lifepak-page .lifepak-cols,
-.lifepak-page .lifepak-note {
-  font-size: 12px;
-  font-weight: 400;
-  font-style: normal;
-  letter-spacing: 0;
-  line-height: 17.5px;
-  color: #545450;
+.lifepak-formula .prysm-photo {
+  margin-top: 29px;
 }
 
 .lifepak-page .prysm-panel .prysm-bullets {
-  margin-top: 16px;
-  padding: 0 4px 0 18px;
+  margin-top: 32px;
+  padding: 0 8px 0 22px;
 }
 
-.lifepak-page .prysm-panel .prysm-bullets li + li {
-  margin-top: 14px;
+.lifepak-page .lifepak-vitamins .prysm-photo {
+  margin-top: 0;
 }
 
-.lifepak-page .prysm-panel .prysm-bullets li::marker {
+.lifepak-page .lifepak-vitamins .prysm-bullets {
+  margin-top: 24px;
+  padding-right: 18px;
+}
+
+.lifepak-anti .lifepak-copy {
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.lifepak-copy,
+.lifepak-cols,
+.lifepak-note {
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 18px;
   color: #545450;
 }
 
-.lifepak-page .prysm-panel strong {
-  font-weight: 700;
-  color: #2a2926;
-}
-
 .lifepak-copy {
-  margin: 14px 4px 0;
+  margin: 22px 8px 0;
 }
 
 .lifepak-copy + .lifepak-copy {
-  margin-top: 14px;
+  margin-top: 18px;
 }
 
-.lifepak-key {
-  margin-bottom: 0;
+.lifepak-network {
+  margin: 20px 8px 0;
+  font-size: 13px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.lifepak-page .lifepak-network + .prysm-bullets {
+  margin-top: 16px;
 }
 
 .lifepak-equivalence {
   display: block;
   width: 100%;
   height: auto;
-  margin: 14px 0 2px;
+  margin: 34px 0 0;
 }
 
 .lifepak-note {
-  margin: 12px 4px 2px;
+  margin: 24px 8px 0;
 }
 
 .lifepak-note a {
   color: #545450;
+  font-style: italic;
   text-decoration: underline;
-  text-underline-offset: 2px;
+  text-underline-offset: 1px;
 }
 
 .lifepak-note a:focus-visible {
@@ -2283,8 +2399,8 @@ body.prysm-body .events-footer {
   display: grid;
   grid-template-columns: auto auto;
   justify-content: center;
-  column-gap: 36px;
-  margin: 20px 0 4px;
+  column-gap: 28px;
+  margin: 40px 0 2px;
 }
 
 .lifepak-cols ul {
@@ -2294,58 +2410,23 @@ body.prysm-body .events-footer {
 }
 
 .lifepak-cols li + li {
-  margin-top: 9px;
+  margin-top: 12px;
 }
 
 .lifepak-cols li::marker {
   color: #545450;
 }
 
-.lifepak-systems {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  width: 276px;
-  margin: 22px auto 0;
-  padding: 0;
-  list-style: none;
-}
-
-.lifepak-systems li {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 92px;
-  margin: 0 0 12px;
-  text-align: center;
-}
-
-.lifepak-systems img {
-  display: block;
-  width: 52px;
-  height: 52px;
-}
-
-.lifepak-systems span {
-  margin-top: 6px;
-  font-size: 10.5px;
-  font-weight: 400;
-  font-style: normal;
-  letter-spacing: 0;
-  line-height: 13px;
-  color: #2c2b29;
-}
-
 .lifepak-page .lifepak-sources {
-  margin-top: 6px;
-  padding: 0 2px 0 2px;
+  margin: 44px 8px 0;
+  padding: 0;
   max-width: 100%;
 }
 
 .lifepak-source {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   max-width: 100%;
   color: inherit;
 }
@@ -2358,18 +2439,13 @@ body.prysm-body .events-footer {
 .lifepak-page .lifepak-source .prysm-dl-title {
   min-width: 0;
   font-size: 12px;
+  font-weight: 400;
   line-height: 16px;
-}
-
-.lifepak-page sup {
-  font-size: 0.65em;
-  line-height: 0;
-  position: relative;
-  top: -0.45em;
+  color: #545450;
 }
 
 .lifepak-page .prysm-cta {
-  margin-top: 61px;
+  margin-top: 103px;
 }
 
 /* Logged-in longevity page. Scoped so the preview stage stays centered. */
