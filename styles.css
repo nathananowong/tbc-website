@@ -2448,6 +2448,21 @@ body.prysm-body .events-footer {
   margin-top: 103px;
 }
 
+.lifepak-page .lifepak-study {
+  text-decoration: none;
+}
+
+.lifepak-page .lifepak-study a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 1px;
+}
+
+.lifepak-page .lifepak-study a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
 /* Logged-in longevity page. Scoped so the preview stage stays centered. */
 
 body.longevity-member .stage {
