@@ -1884,6 +1884,11 @@ body.join .join-switch a:focus-visible {
   outline-offset: 3px;
 }
 
+.prysm-page:not(.lifepak-page) .prysm-bullets strong {
+  font-weight: 700;
+  font-style: normal;
+}
+
 .prysm-acc {
   border-bottom: 1px solid var(--ink);
 }
