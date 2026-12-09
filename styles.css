@@ -2871,6 +2871,14 @@ body.why-pharmanex .why-video {
   background: #c9d0d8;
 }
 
+body.why-pharmanex .why-hero .why-video {
+  margin: 48px 0;
+}
+
+body.why-pharmanex .why-legacy .why-downloads {
+  margin: 36px 0 0;
+}
+
 body.why-pharmanex .why-video video {
   display: block;
   position: static;
