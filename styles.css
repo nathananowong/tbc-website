@@ -2859,28 +2859,32 @@ body.why-pharmanex .why-acc .prysm-panel {
   padding: 2px 0 26px;
 }
 
+/* 16:9 of the column width. iPhone Safari was painting these videos
+   edge to edge and cropping the poster. content-box keeps the padding
+   height from collapsing under the global border-box rule. */
 body.why-pharmanex .why-video {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  margin: 6px 0 0;
-  background: #c9d0d8;
-}
-
-body.why-pharmanex .why-video:has(video) {
   position: relative;
   display: block;
+  box-sizing: content-box;
+  width: 100%;
+  max-width: 100%;
+  height: 0;
+  margin: 6px 0 0;
+  padding: 0 0 56.25%;
   overflow: hidden;
+  background: #c9d0d8;
 }
 
 body.why-pharmanex .why-video video {
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: 0;
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
 }
 
 body.why-pharmanex .why-video-label {
