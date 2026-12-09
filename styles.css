@@ -2645,3 +2645,348 @@ body.home .brand-tag img {
   }
 }
 
+/* Why Pharmanex banner on the logged-in longevity page. */
+
+body.longevity-member .why-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-sizing: border-box;
+  width: calc(100% - 28px);
+  max-width: 348px;
+  margin: 56px auto 0;
+  padding: 9px 16px 9px 9px;
+  background: var(--field);
+  color: var(--ink);
+  text-align: left;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body.longevity-member .why-banner:hover,
+body.longevity-member .why-banner:active,
+body.longevity-member .why-banner:focus {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+body.longevity-member .why-banner:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+body.longevity-member .why-banner img {
+  display: block;
+  width: 86px;
+  height: 86px;
+  object-fit: cover;
+  flex: none;
+}
+
+body.longevity-member .why-banner-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+body.longevity-member .why-banner-title,
+body.longevity-member .why-banner-text {
+  display: block;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+body.longevity-member .why-banner-title {
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+body.longevity-member .why-banner-text {
+  font-size: 13.5px;
+  line-height: 1.28;
+}
+
+body.longevity-member .why-tm {
+  font-size: 0.58em;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 0;
+  position: relative;
+  top: -0.7em;
+  margin-left: 0.04em;
+}
+
+/* Why Pharmanex page. Scoped so Prysm, LifePak, and the preview longevity page stay as they are. */
+
+body.why-pharmanex .why-page {
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 54px 0 4px;
+  color: var(--ink);
+}
+
+body.why-pharmanex .why-hero {
+  padding: 0 36px;
+  text-align: center;
+}
+
+body.why-pharmanex .why-hero h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+body.why-pharmanex .why-tm {
+  font-size: 0.52em;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: 0;
+  line-height: 0;
+  position: relative;
+  top: -0.75em;
+  margin-left: 0.05em;
+}
+
+body.why-pharmanex .why-tagline {
+  margin: 42px 0 0;
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+body.why-pharmanex .why-hero-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 18px 0 0;
+}
+
+body.why-pharmanex .why-legacy {
+  margin: 22px 36px 0;
+}
+
+body.why-pharmanex .why-legacy h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--ink);
+}
+
+body.why-pharmanex .why-rule {
+  display: block;
+  height: 1px;
+  margin: 16px 0 0;
+  padding: 0;
+  border: 0;
+  background: var(--ink);
+}
+
+body.why-pharmanex .why-bullets {
+  margin: 18px 0 0;
+  padding: 0 0 0 16px;
+  list-style: disc;
+  text-align: left;
+  font-size: 12.5px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: -0.012em;
+  line-height: 1.42;
+  color: #2c2b29;
+}
+
+body.why-pharmanex .why-bullets li + li {
+  margin-top: 16px;
+}
+
+body.why-pharmanex .why-bullets li::marker {
+  color: #2c2b29;
+}
+
+body.why-pharmanex .why-bullets strong,
+body.why-pharmanex .why-copy strong {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+body.why-pharmanex .why-emblem {
+  display: block;
+  width: 112px;
+  height: auto;
+  margin: 32px auto 0;
+}
+
+body.why-pharmanex .why-acc {
+  margin: 36px 36px 0;
+}
+
+body.why-pharmanex .why-acc .prysm-acc-row {
+  min-height: 64px;
+  padding: 12px 2px 12px 2px;
+  gap: 10px;
+}
+
+body.why-pharmanex .why-acc .prysm-q {
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+/* Expanded mockups keep the circled plus. Prysm and LifePak switch it to a minus. */
+body.why-pharmanex .prysm-acc[open] .prysm-icon::after {
+  content: "";
+  width: 1.15px;
+  height: 7px;
+}
+
+body.why-pharmanex .why-acc .prysm-panel {
+  padding: 2px 0 26px;
+}
+
+body.why-pharmanex .why-video {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 6px 0 0;
+  background: #c9d0d8;
+}
+
+body.why-pharmanex .why-video-label {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.01em;
+  line-height: 1.45;
+  text-align: center;
+  color: var(--ink);
+}
+
+body.why-pharmanex .prysm-panel .why-bullets {
+  margin-top: 22px;
+  padding: 0 6px 0 20px;
+}
+
+body.why-pharmanex .why-video + .why-bullets {
+  margin-top: 22px;
+}
+
+body.why-pharmanex .why-bullets + .why-video {
+  margin-top: 22px;
+}
+
+body.why-pharmanex .why-downloads {
+  list-style: none;
+  margin: 22px 2px 0;
+  padding: 0;
+}
+
+body.why-pharmanex .why-downloads li + li {
+  margin-top: 18px;
+}
+
+body.why-pharmanex .why-dl {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: inherit;
+  cursor: default;
+}
+
+body.why-pharmanex .why-dl .prysm-dl-title {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+body.why-pharmanex .why-dl .prysm-dl-meta {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #3c3b39;
+}
+
+body.why-pharmanex .why-photo,
+body.why-pharmanex .why-venn {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+body.why-pharmanex .why-photo {
+  margin: 4px 0 0;
+}
+
+body.why-pharmanex .why-copy {
+  margin: 18px 2px 0;
+  font-size: 12.5px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: -0.012em;
+  line-height: 1.45;
+  text-align: left;
+  color: #2c2b29;
+}
+
+body.why-pharmanex .why-venn {
+  margin: 8px 0 0;
+}
+
+body.why-pharmanex .why-venn + .why-downloads {
+  margin-top: 4px;
+}
+
+body.why-pharmanex .why-explore {
+  margin: 52px 0 0;
+  text-align: center;
+}
+
+body.why-pharmanex .why-explore a {
+  font-size: 17px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  color: var(--ink);
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body.why-pharmanex .why-explore a:hover,
+body.why-pharmanex .why-explore a:active,
+body.why-pharmanex .why-explore a:focus {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+body.why-pharmanex .why-explore a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+body.why-pharmanex .events-footer {
+  max-width: 440px;
+  margin-top: 64px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
