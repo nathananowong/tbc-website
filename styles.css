@@ -2859,28 +2859,26 @@ body.why-pharmanex .why-acc .prysm-panel {
   padding: 2px 0 26px;
 }
 
+/* The video stays in normal flow. Its used width is the accordion column,
+   and height: auto is that width at 16:9, so the element itself is that
+   size. A percentage height on an absolute video can resolve against a
+   0-height parent and fall back to the 1280×720 frame. */
 body.why-pharmanex .why-video {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  max-width: 100%;
   margin: 6px 0 0;
   background: #c9d0d8;
 }
 
-body.why-pharmanex .why-video:has(video) {
-  position: relative;
-  display: block;
-  overflow: hidden;
-}
-
 body.why-pharmanex .why-video video {
-  position: absolute;
-  inset: 0;
+  display: block;
+  position: static;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
 }
 
 body.why-pharmanex .why-video-label {
