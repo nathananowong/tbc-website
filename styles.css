@@ -2859,31 +2859,25 @@ body.why-pharmanex .why-acc .prysm-panel {
   padding: 2px 0 26px;
 }
 
-/* 16:9 of the column width. iPhone Safari was painting these videos
-   edge to edge and cropping the poster. content-box keeps the padding
-   height from collapsing under the global border-box rule. */
+/* The video stays in normal flow. Its used width is the accordion column,
+   and height: auto is that width at 16:9, so the element itself is that
+   size. A percentage height on an absolute video can resolve against a
+   0-height parent and fall back to the 1280×720 frame. */
 body.why-pharmanex .why-video {
-  position: relative;
   display: block;
-  box-sizing: content-box;
   width: 100%;
   max-width: 100%;
-  height: 0;
   margin: 6px 0 0;
-  padding: 0 0 56.25%;
-  overflow: hidden;
   background: #c9d0d8;
 }
 
 body.why-pharmanex .why-video video {
-  position: absolute;
-  top: 0;
-  left: 0;
   display: block;
+  position: static;
   width: 100%;
-  height: 100%;
   max-width: 100%;
-  max-height: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
   object-fit: contain;
 }
 
