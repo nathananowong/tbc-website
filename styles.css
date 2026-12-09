@@ -2869,6 +2869,20 @@ body.why-pharmanex .why-video {
   background: #c9d0d8;
 }
 
+body.why-pharmanex .why-video:has(video) {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+body.why-pharmanex .why-video video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 body.why-pharmanex .why-video-label {
   margin: 0;
   font-size: 15px;
