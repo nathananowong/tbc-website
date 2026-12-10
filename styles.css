@@ -2816,6 +2816,15 @@ body.why-pharmanex .why-bullets li::marker {
   color: #545450;
 }
 
+body.why-pharmanex .why-bullets a.why-cite,
+body.why-pharmanex .why-bullets a.why-cite:visited,
+body.why-pharmanex .why-bullets a.why-cite:hover,
+body.why-pharmanex .why-bullets a.why-cite:active {
+  color: inherit;
+  font-style: italic;
+  text-decoration: underline;
+}
+
 body.why-pharmanex .why-bullets strong,
 body.why-pharmanex .why-copy strong {
   font-weight: 700;
