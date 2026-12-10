@@ -2857,13 +2857,6 @@ body.why-pharmanex .why-acc .prysm-q {
   color: var(--ink);
 }
 
-/* Expanded mockups keep the circled plus. Prysm and LifePak switch it to a minus. */
-body.why-pharmanex .prysm-acc[open] .prysm-icon::after {
-  content: "";
-  width: 1.15px;
-  height: 7px;
-}
-
 body.why-pharmanex .why-acc .prysm-panel {
   padding: 2px 0 26px;
 }
