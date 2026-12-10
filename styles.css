@@ -2984,3 +2984,41 @@ body.why-pharmanex .events-footer {
   margin-right: auto;
 }
 
+/* Why Pharmanex content embedded on the longevity member page.
+   The shared why-pharmanex rules style the column. These overrides
+   only place that column under the products and keep the longevity footer. */
+
+body.longevity-member .stage .why-page {
+  align-self: center;
+  width: min(440px, calc(100% + 32px));
+  max-width: 440px;
+  margin: 80px 0 0;
+  padding: 0;
+}
+
+body.longevity-member .member-why-rule {
+  display: block;
+  height: 1px;
+  margin: 0 36px 51px;
+  padding: 0;
+  border: 0;
+  background: var(--ink);
+}
+
+body.longevity-member .why-hero .why-video {
+  margin-bottom: 36px;
+}
+
+body.longevity-member .why-legacy {
+  margin-top: 0;
+}
+
+body.longevity-member .why-legacy > .why-bullets {
+  margin-top: 0;
+}
+
+body.longevity-member.why-pharmanex .events-footer {
+  max-width: none;
+  margin-top: 74px;
+}
+
