@@ -1832,7 +1832,19 @@ body.join .join-switch a:focus-visible {
 }
 
 .prysm-faq {
-  margin-top: 56px;
+  margin-top: 44px;
+}
+
+.prysm-love .prysm-bullets {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.prysm-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 38px 0 0;
 }
 
 .prysm-bullets {
