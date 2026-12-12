@@ -3117,7 +3117,7 @@ body.longevity-member.why-pharmanex .events-footer {
 
 .youthspan-page .youthspan-still {
   width: 104px;
-  margin-top: 24px;
+  margin-top: 40px;
 }
 
 .youthspan-page .youthspan-graphic {
@@ -3182,4 +3182,13 @@ body.longevity-member.why-pharmanex .events-footer {
 .youthspan-page .youthspan-formula .prysm-tm {
   font-weight: inherit;
   font-style: inherit;
+}
+
+.youthspan-page .youthspan-formula .lifepak-copy a.why-cite,
+.youthspan-page .youthspan-formula .lifepak-copy a.why-cite:visited,
+.youthspan-page .youthspan-formula .lifepak-copy a.why-cite:hover,
+.youthspan-page .youthspan-formula .lifepak-copy a.why-cite:active {
+  color: inherit;
+  font-style: italic;
+  text-decoration: underline;
 }
