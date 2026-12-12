@@ -2164,6 +2164,76 @@ body.prysm-body .events-footer {
   line-height: 18px;
 }
 
+/* Prysm iO type and colors matched to LifePak. Scoped so LifePak, the header, and the footer stay as they are. */
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-tagline {
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 18px;
+  color: #545450;
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-bullets {
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 18px;
+  color: #545450;
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-bullets li + li {
+  margin-top: 18px;
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-bullets li::marker {
+  color: #545450;
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-bullets strong {
+  font-weight: 700;
+  font-style: normal;
+  color: #2a2926;
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-q {
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-note {
+  font-size: 11px;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0;
+  line-height: 18px;
+  color: #545450;
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-improve .prysm-habit-label {
+  font-size: 13px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-improve .prysm-habit-text {
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 18px;
+  color: #545450;
+}
+
 /* LifePak. Scoped to this page so Prysm iO, the header, and the footer stay as they are. */
 
 .lifepak-page {
