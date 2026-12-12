@@ -2234,6 +2234,35 @@ body.prysm-body .prysm-page:not(.lifepak-page) .prysm-improve .prysm-habit-text 
   color: #545450;
 }
 
+/* Prysm iO closing headline and order button. Type, the gap under the line, the gap above the button, and the gap from the button to the footer match Youthspan. LifePak and Youthspan stay unchanged. */
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-close {
+  margin: 78px 40px 0;
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-close h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+  text-align: center;
+  color: var(--ink);
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-cta {
+  margin-top: 90px;
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) {
+  padding-bottom: 40px;
+}
+
+body.prysm-body:has(.prysm-page:not(.lifepak-page)) .events-footer {
+  margin-top: 93px;
+}
+
 /* LifePak. Scoped to this page so Prysm iO, the header, and the footer stay as they are. */
 
 .lifepak-page {
