@@ -3173,3 +3173,13 @@ body.longevity-member.why-pharmanex .events-footer {
   color: #545450;
 }
 
+.youthspan-page .youthspan-formula .lifepak-sources {
+  display: flex;
+  justify-content: center;
+  margin: 44px 0 0;
+}
+
+.youthspan-page .youthspan-formula .prysm-tm {
+  font-weight: inherit;
+  font-style: inherit;
+}
