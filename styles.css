@@ -3192,3 +3192,20 @@ body.longevity-member.why-pharmanex .events-footer {
   font-style: italic;
   text-decoration: underline;
 }
+
+/* Youthspan closing headline only. LifePak keeps its Designed For list and spacing. */
+.youthspan-page .lifepak-designed {
+  margin-top: 78px;
+}
+
+.youthspan-page .lifepak-designed h2 {
+  line-height: 1.15;
+}
+
+.youthspan-page .prysm-cta {
+  margin-top: 90px;
+}
+
+body.prysm-body:has(.youthspan-page) .events-footer {
+  margin-top: 93px;
+}
