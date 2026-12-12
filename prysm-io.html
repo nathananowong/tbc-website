@@ -133,6 +133,8 @@
       <section class="prysm-close">
         <h2>Engineered For<br>Precision Nutrition Optimizers</h2>
       </section>
+
+      <p class="prysm-cta"><a class="prysm-order" href="#">order now</a></p>
     </main>
 
     <footer class="events-footer">
@@ -198,6 +200,11 @@
         sync();
         item.addEventListener("toggle", function () {
           requestAnimationFrame(sync);
+        });
+      });
+      document.querySelectorAll(".prysm-order").forEach(function (link) {
+        link.addEventListener("click", function (event) {
+          if (link.getAttribute("href") === "#") event.preventDefault();
         });
       });
     </script>
