@@ -3140,3 +3140,36 @@ body.longevity-member.why-pharmanex .events-footer {
   padding-right: 8px;
 }
 
+.youthspan-page .youthspan-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 2px 0 0;
+}
+
+.youthspan-page .prysm-panel .prysm-bullets {
+  margin-top: 22px;
+}
+
+.youthspan-page .prysm-panel .prysm-bullets sup {
+  font-size: 0.65em;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 0;
+  position: relative;
+  top: -0.45em;
+}
+
+.youthspan-page .prysm-panel .lifepak-sources {
+  margin-top: 26px;
+}
+
+.youthspan-page .lifepak-source .prysm-dl-meta {
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 16px;
+  color: #545450;
+}
+
