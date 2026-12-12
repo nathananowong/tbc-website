@@ -3113,3 +3113,30 @@ body.longevity-member.why-pharmanex .events-footer {
   margin-top: 74px;
 }
 
+/* ageLOC Youthspan. Scoped to this page so LifePak, Prysm iO, and the footer stay as they are. */
+
+.youthspan-page .youthspan-still {
+  width: 104px;
+  margin-top: 24px;
+}
+
+.youthspan-page .youthspan-graphic {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 29px 0 0;
+}
+
+.youthspan-page .youthspan-map {
+  width: calc(100% + 68px);
+  max-width: none;
+  margin-left: -34px;
+  margin-right: -34px;
+}
+
+.youthspan-page .prysm-acc-row {
+  gap: 12px;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
