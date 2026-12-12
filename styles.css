@@ -2167,12 +2167,12 @@ body.prysm-body .events-footer {
 /* Prysm iO type and colors matched to LifePak. Scoped so LifePak, the header, and the footer stay as they are. */
 
 body.prysm-body .prysm-page:not(.lifepak-page) .prysm-tagline {
-  font-size: 11px;
-  font-weight: 400;
+  font-size: 14px;
+  font-weight: 700;
   font-style: normal;
   letter-spacing: 0;
-  line-height: 18px;
-  color: #545450;
+  line-height: 1.25;
+  color: var(--ink);
 }
 
 body.prysm-body .prysm-page:not(.lifepak-page) .prysm-bullets {
