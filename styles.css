@@ -1869,6 +1869,15 @@ body.join .join-switch a:focus-visible {
   color: #3c3b39;
 }
 
+.prysm-page .prysm-bullets a.why-cite,
+.prysm-page .prysm-bullets a.why-cite:visited,
+.prysm-page .prysm-bullets a.why-cite:hover,
+.prysm-page .prysm-bullets a.why-cite:active {
+  color: inherit;
+  font-style: italic;
+  text-decoration: underline;
+}
+
 .prysm-panel .prysm-bullets {
   border: 0;
   margin-top: 16px;
