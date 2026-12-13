@@ -2960,6 +2960,11 @@ body.why-pharmanex .why-emblem {
   margin: 52px auto 54px;
 }
 
+/* Logged-in page only. The Olympic emblem matches the No. 1 badge width. */
+body.longevity-member.why-pharmanex .why-emblem {
+  width: 147px;
+}
+
 body.why-pharmanex .why-acc {
   margin: 36px 36px 0;
 }
