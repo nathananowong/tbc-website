@@ -3190,6 +3190,16 @@ body.why-pharmanex .why-trusted .why-acc {
   margin-top: 6px;
 }
 
+/* An open country closes with its own line, then a gap, then the next
+   country opens on a separate line. Collapsed rows keep one shared line. */
+body.why-pharmanex .why-trusted .prysm-acc[open]:has(+ .prysm-acc) {
+  margin-bottom: 36px;
+}
+
+body.why-pharmanex .why-trusted .prysm-acc[open] + .prysm-acc {
+  border-top: 1px solid var(--ink);
+}
+
 .why-trusted .why-source {
   margin: 18px 4px 0 10px;
   font-size: 11px;
