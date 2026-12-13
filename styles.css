@@ -3225,6 +3225,183 @@ body.why-pharmanex .why-trusted .prysm-panel .why-bullets {
   margin-bottom: 58px;
 }
 
+/* Why Pharmanex copied onto LifePak, under that page's order button.
+   These rules repeat the logged-in section so LifePak's own accordion
+   styles do not restyle it. The line under the heading is only here. */
+
+.lifepak-page > .why-page {
+  max-width: 440px;
+  width: 100%;
+  margin: 99px auto 0;
+  padding: 0;
+  color: var(--ink);
+}
+
+.lifepak-page .why-hero {
+  padding: 0 36px;
+  text-align: center;
+}
+
+.lifepak-page .why-hero h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  color: var(--ink);
+}
+
+.lifepak-page .why-tm {
+  font-size: 0.52em;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: 0;
+  line-height: 0;
+  position: relative;
+  top: -0.78em;
+  margin-left: 0.05em;
+}
+
+.lifepak-page .why-hero-rule {
+  display: block;
+  height: 1px;
+  margin: 33px 0 30px;
+  padding: 0;
+  border: 0;
+  background: var(--ink);
+}
+
+.lifepak-page .why-hero .why-tagline {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--ink);
+}
+
+.lifepak-page .why-video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 6px 0 0;
+  background: #c9d0d8;
+}
+
+.lifepak-page .why-hero .why-video {
+  margin: 48px 0 36px;
+}
+
+.lifepak-page .why-video video {
+  display: block;
+  position: static;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+.lifepak-page .why-legacy {
+  margin: 0 36px;
+}
+
+.lifepak-page .why-bullets {
+  margin: 18px 0 0;
+  padding: 0 0 0 16px;
+  list-style: disc;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 18px;
+  color: #545450;
+}
+
+.lifepak-page .why-legacy > .why-bullets {
+  margin-top: 0;
+}
+
+.lifepak-page .why-bullets li + li {
+  margin-top: 18px;
+}
+
+.lifepak-page .why-bullets li::marker {
+  color: #545450;
+}
+
+.lifepak-page .why-bullets a.why-cite,
+.lifepak-page .why-bullets a.why-cite:visited,
+.lifepak-page .why-bullets a.why-cite:hover,
+.lifepak-page .why-bullets a.why-cite:active {
+  color: inherit;
+  font-style: italic;
+  text-decoration: underline;
+}
+
+.lifepak-page .why-emblem {
+  display: block;
+  width: 125px;
+  height: auto;
+  margin: 52px auto 54px;
+}
+
+.lifepak-page .why-page .why-acc {
+  margin: 36px 36px 0;
+}
+
+.lifepak-page .why-page .why-trusted .why-acc {
+  margin-top: 60px;
+}
+
+.lifepak-page .why-page .prysm-acc-row {
+  min-height: 64px;
+  padding: 12px 2px;
+  gap: 10px;
+}
+
+.lifepak-page .why-page .prysm-q {
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.lifepak-page .why-page .prysm-panel {
+  padding: 2px 0 26px;
+}
+
+.lifepak-page .why-page .prysm-panel .why-bullets {
+  margin-top: 22px;
+  padding: 0 6px 0 20px;
+}
+
+.lifepak-page .why-video + .why-bullets {
+  margin-top: 22px;
+}
+
+.lifepak-page .why-trusted .prysm-acc[open] .prysm-acc-row {
+  min-height: 0;
+  padding-top: 23px;
+  padding-bottom: 0;
+}
+
+.lifepak-page .why-trusted .prysm-panel .why-bullets {
+  margin-top: 19.5px;
+}
+
+/* LifePak's page padding sits under this copy, so a smaller bottom margin
+   keeps the same 132px from the order button to the footer line. */
+.lifepak-page .why-trusted .prysm-cta {
+  margin-bottom: 28px;
+}
+
 /* ageLOC Youthspan. Scoped to this page so LifePak, Prysm iO, and the footer stay as they are. */
 
 .youthspan-page .youthspan-still {
