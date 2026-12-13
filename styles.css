@@ -3274,11 +3274,11 @@ body.why-pharmanex .why-trusted .prysm-panel .why-bullets {
 
 .lifepak-page .why-hero .why-tagline {
   margin: 0;
-  font-size: 14px;
+  font-size: 17px;
   font-weight: 700;
-  font-style: normal;
-  letter-spacing: 0;
-  line-height: 1.25;
+  font-style: italic;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
   text-align: center;
   color: var(--ink);
 }
