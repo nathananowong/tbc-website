@@ -3295,7 +3295,7 @@ body.why-pharmanex .why-trusted .prysm-panel .why-bullets {
 .lifepak-page .why-hero-rule {
   display: block;
   height: 1px;
-  margin: 33px 0 30px;
+  margin: 33px 0 40px;
   padding: 0;
   border: 0;
   background: var(--ink);
@@ -3321,7 +3321,7 @@ body.why-pharmanex .why-trusted .prysm-panel .why-bullets {
 }
 
 .lifepak-page .why-hero .why-video {
-  margin: 48px 0 36px;
+  margin: 39px 0 36px;
 }
 
 .lifepak-page .why-video video {
