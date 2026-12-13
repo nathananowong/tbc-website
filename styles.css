@@ -2550,6 +2550,26 @@ body.prysm-body:has(.prysm-page:not(.lifepak-page)) .events-footer {
   max-width: 100%;
 }
 
+.lifepak-page .lifepak-formula .lifepak-info {
+  display: flex;
+  justify-content: center;
+  margin: 46px 0 55px;
+}
+
+.lifepak-page .lifepak-info .prysm-tm {
+  font-weight: inherit;
+  font-style: inherit;
+}
+
+.lifepak-page .lifepak-info .prysm-dl-meta {
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 16px;
+  color: #545450;
+}
+
 .lifepak-source {
   display: flex;
   align-items: center;
