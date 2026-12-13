@@ -3127,6 +3127,19 @@ body.longevity-member .member-why-rule {
   background: var(--ink);
 }
 
+/* Same type as the Prysm iO fingertip line, with that line's gap under the title.
+   The hero video keeps its 48px top margin, so the line does not crowd the video. */
+body.longevity-member .why-hero .why-tagline {
+  margin: 22px auto 0;
+  font-size: 14px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--ink);
+}
+
 body.longevity-member .why-hero .why-video {
   margin-bottom: 36px;
 }
