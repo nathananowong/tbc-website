@@ -3157,6 +3157,69 @@ body.longevity-member.why-pharmanex .events-footer {
   margin-top: 74px;
 }
 
+/* Trusted Globally, under the three Why Pharmanex accordions on the member page. */
+
+.why-trusted {
+  margin-top: 49px;
+}
+
+.why-trusted h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--ink);
+}
+
+.why-trusted-badge {
+  display: block;
+  width: 147px;
+  height: auto;
+  margin: 44px auto 0;
+}
+
+/* The shared why-acc margin is more specific, so this has to name the page too. */
+body.why-pharmanex .why-trusted .why-acc {
+  margin-top: 60px;
+}
+
+.why-trusted .prysm-panel .why-bullets {
+  margin-top: 6px;
+}
+
+/* An open country closes with its own line, then a gap, then the next
+   country opens on a separate line. Collapsed rows keep one shared line. */
+body.why-pharmanex .why-trusted .prysm-acc[open]:has(+ .prysm-acc) {
+  margin-bottom: 36px;
+}
+
+body.why-pharmanex .why-trusted .prysm-acc[open] + .prysm-acc {
+  border-top: 1px solid var(--ink);
+}
+
+.why-trusted .why-source {
+  margin: 18px 4px 0 10px;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0;
+  line-height: 13px;
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  text-underline-offset: 1px;
+  color: #545450;
+}
+
+/* 58px under the button, plus the footer's own top margin, is the 132px gap in the overview. */
+.why-trusted .prysm-cta {
+  margin-top: 84px;
+  margin-bottom: 58px;
+}
+
 /* ageLOC Youthspan. Scoped to this page so LifePak, Prysm iO, and the footer stay as they are. */
 
 .youthspan-page .youthspan-still {
