@@ -3186,18 +3186,11 @@ body.why-pharmanex .why-trusted .why-acc {
   margin-top: 60px;
 }
 
-.why-trusted .prysm-panel .why-bullets {
-  margin-top: 6px;
-}
-
-/* An open country closes with its own line, then a gap, then the next
-   country opens on a separate line. Collapsed rows keep one shared line. */
-body.why-pharmanex .why-trusted .prysm-acc[open]:has(+ .prysm-acc) {
-  margin-bottom: 36px;
-}
-
-body.why-pharmanex .why-trusted .prysm-acc[open] + .prysm-acc {
-  border-top: 1px solid var(--ink);
+/* The shared panel bullet margin is more specific, so this names the page too.
+   18px puts the first bullet the same distance under the country heading as the
+   first bullet under Measure What Matters. */
+body.why-pharmanex .why-trusted .prysm-panel .why-bullets {
+  margin-top: 18px;
 }
 
 .why-trusted .why-source {
