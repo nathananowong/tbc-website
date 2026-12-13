@@ -2485,6 +2485,15 @@ body.prysm-body:has(.prysm-page:not(.lifepak-page)) .events-footer {
   margin-top: 18px;
 }
 
+.lifepak-page .lifepak-copy a.why-cite,
+.lifepak-page .lifepak-copy a.why-cite:visited,
+.lifepak-page .lifepak-copy a.why-cite:hover,
+.lifepak-page .lifepak-copy a.why-cite:active {
+  color: inherit;
+  font-style: italic;
+  text-decoration: underline;
+}
+
 .lifepak-network {
   margin: 20px 8px 0;
   font-size: 13px;
@@ -3286,7 +3295,7 @@ body.why-pharmanex .why-trusted .prysm-panel .why-bullets {
 .lifepak-page .why-hero-rule {
   display: block;
   height: 1px;
-  margin: 33px 0 30px;
+  margin: 33px 0 40px;
   padding: 0;
   border: 0;
   background: var(--ink);
@@ -3312,7 +3321,7 @@ body.why-pharmanex .why-trusted .prysm-panel .why-bullets {
 }
 
 .lifepak-page .why-hero .why-video {
-  margin: 48px 0 36px;
+  margin: 39px 0 36px;
 }
 
 .lifepak-page .why-video video {
