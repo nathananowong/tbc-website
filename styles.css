@@ -3214,9 +3214,10 @@ body.why-pharmanex .why-trusted .prysm-acc[open] + .prysm-acc {
   color: #545450;
 }
 
+/* 58px under the button, plus the footer's own top margin, is the 132px gap in the overview. */
 .why-trusted .prysm-cta {
   margin-top: 84px;
-  margin-bottom: 134px;
+  margin-bottom: 58px;
 }
 
 /* ageLOC Youthspan. Scoped to this page so LifePak, Prysm iO, and the footer stay as they are. */
