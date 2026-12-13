@@ -3186,11 +3186,18 @@ body.why-pharmanex .why-trusted .why-acc {
   margin-top: 60px;
 }
 
-/* The shared panel bullet margin is more specific, so this names the page too.
-   18px puts the first bullet the same distance under the country heading as the
-   first bullet under Measure What Matters. */
+/* An open heading stays about 23px under the line above it. The empty
+   space under that heading is removed so the first bullet sits about 24px
+   below the heading, matching the open-country mockup. Collapsed rows stay
+   at the shared 64px height. */
+body.why-pharmanex .why-trusted .prysm-acc[open] .prysm-acc-row {
+  min-height: 0;
+  padding-top: 23px;
+  padding-bottom: 0;
+}
+
 body.why-pharmanex .why-trusted .prysm-panel .why-bullets {
-  margin-top: 18px;
+  margin-top: 19.5px;
 }
 
 .why-trusted .why-source {
