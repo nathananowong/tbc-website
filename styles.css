@@ -1835,8 +1835,20 @@ body.join .join-switch a:focus-visible {
   margin-top: 44px;
 }
 
+/* The score photo sits under the divider and above the bullets, same width as the chart. */
+.prysm-love-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 22px;
+  border-top: 1px solid var(--ink);
+  padding-top: 25px;
+}
+
 .prysm-love .prysm-bullets {
+  border-top: 0;
   border-bottom: 0;
+  padding-top: 0;
   padding-bottom: 0;
 }
 
