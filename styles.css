@@ -3394,8 +3394,34 @@ body.why-pharmanex .why-trusted .prysm-panel .why-bullets {
   margin: 36px 36px 0;
 }
 
+/* Intro under LifePak's trusted heading only. The member page has no intro,
+   so its heading-to-badge gap stays on the shared badge rule. */
+.lifepak-page .why-trusted-intro {
+  margin: 27px 36px 0;
+  font-size: 11.5px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: center;
+  color: #545450;
+}
+
+/* "No. 1" is narrower than the line above it, so a phone column that fits
+   "weight management" also keeps "No. 1" on that third line. The break is
+   only for that phone width. On the 440px column it is removed. */
+@media (min-width: 440px) {
+  .lifepak-page .why-trusted-intro br.why-trusted-phone-break {
+    display: none;
+  }
+}
+
+.lifepak-page .why-trusted-badge {
+  margin-top: 51px;
+}
+
 .lifepak-page .why-page .why-trusted .why-acc {
-  margin-top: 60px;
+  margin-top: 54px;
 }
 
 .lifepak-page .why-page .prysm-acc-row {
