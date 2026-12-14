@@ -2110,6 +2110,17 @@ body.join .join-switch a:focus-visible {
   outline-offset: 3px;
 }
 
+/* Prysm iO, LifePak, and Youthspan only. Same height, padding, and type size as
+   the longevity "login to access" pill, and the same rendered width (172.45px).
+   The logged-in longevity page is not .prysm-body, so its order button stays 110×32. */
+body.prysm-body .prysm-order {
+  width: 172.453125px;
+  height: 33px;
+  padding: 0 29px;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
 body.prysm-body .events-footer {
   max-width: 440px;
   margin-top: 64px;
