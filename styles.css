@@ -3407,6 +3407,15 @@ body.why-pharmanex .why-trusted .prysm-panel .why-bullets {
   color: #545450;
 }
 
+/* "No. 1" is narrower than the line above it, so a phone column that fits
+   "weight management" also keeps "No. 1" on that third line. The break is
+   only for that phone width. On the 440px column it is removed. */
+@media (min-width: 440px) {
+  .lifepak-page .why-trusted-intro br.why-trusted-phone-break {
+    display: none;
+  }
+}
+
 .lifepak-page .why-trusted-badge {
   margin-top: 51px;
 }
