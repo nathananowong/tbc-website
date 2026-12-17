@@ -2187,6 +2187,22 @@ body.prysm-body .events-footer {
   line-height: 18px;
 }
 
+/* Study download under the score reference. Same icon and grey type as the LifePak and Youthspan rows. */
+.prysm-improve .prysm-improve-dl {
+  margin: 50px 0 21px;
+  padding: 0 0 0 20px;
+}
+
+.prysm-improve .prysm-improve-dl .prysm-dl-title,
+.prysm-improve .prysm-improve-dl .prysm-dl-meta {
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: -0.01em;
+  line-height: 16px;
+  color: #545450;
+}
+
 /* Prysm iO type and colors matched to LifePak. Scoped so LifePak, the header, and the footer stay as they are. */
 
 body.prysm-body .prysm-page:not(.lifepak-page) .prysm-tagline {
