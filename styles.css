@@ -2675,7 +2675,7 @@ body.prysm-body:has(.prysm-page:not(.lifepak-page)) .events-footer {
 }
 
 .lifepak-disclaimer {
-  margin: 12px 0 0 14px;
+  margin: 24px 0 0 14px;
   max-width: 280px;
   font-size: 10.5px;
   font-weight: 400;
