@@ -2292,9 +2292,14 @@ body.prysm-body .prysm-page:not(.lifepak-page) .prysm-close h2 {
   color: var(--ink);
 }
 
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-close {
+  margin-left: 16px;
+  margin-right: 16px;
+}
+
 body.prysm-body .prysm-page:not(.lifepak-page) .prysm-healthmaxxing-copy {
   margin: 30px auto 0;
-  max-width: 360px;
+  max-width: 358px;
   font-size: 14.5px;
   font-weight: 400;
   line-height: 1.45;
@@ -2312,7 +2317,7 @@ body.prysm-body .prysm-page:not(.lifepak-page) .prysm-cta {
 }
 
 body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore {
-  margin: 104px 40px 0;
+  margin: 104px 16px 0;
   text-align: center;
 }
 
