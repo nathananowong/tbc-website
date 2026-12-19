@@ -2275,10 +2275,10 @@ body.prysm-body .prysm-page:not(.lifepak-page) .prysm-improve .prysm-habit-text 
   color: #545450;
 }
 
-/* Prysm iO closing headline, description, order button, and Explore More. LifePak and Youthspan stay unchanged. */
+/* Prysm iO closing headline, description, and order button. LifePak and Youthspan stay unchanged. */
 
 body.prysm-body .prysm-page:not(.lifepak-page) .prysm-close {
-  margin: 80px 40px 0;
+  margin: 76px 40px 0;
 }
 
 body.prysm-body .prysm-page:not(.lifepak-page) .prysm-close h2 {
@@ -2293,12 +2293,12 @@ body.prysm-body .prysm-page:not(.lifepak-page) .prysm-close h2 {
 }
 
 body.prysm-body .prysm-page:not(.lifepak-page) .prysm-close-copy {
-  margin: 34px -20px 0;
-  font-size: 13px;
+  margin: 30px -20px 0;
+  font-size: 12px;
   font-weight: 400;
   font-style: normal;
   letter-spacing: 0;
-  line-height: 17px;
+  line-height: 16px;
   text-align: center;
   color: var(--ink);
 }
@@ -2309,58 +2309,7 @@ body.prysm-body .prysm-page:not(.lifepak-page) .prysm-close-copy strong {
 }
 
 body.prysm-body .prysm-page:not(.lifepak-page) .prysm-cta {
-  margin-top: 84px;
-}
-
-body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore {
-  margin: 102px 28px 0;
-  text-align: center;
-}
-
-body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore h2 {
-  margin: 0;
-  font-size: 17px;
-  font-weight: 700;
-  font-style: italic;
-  letter-spacing: -0.015em;
-  line-height: 1.15;
-  text-align: center;
-  color: var(--ink);
-}
-
-body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore-link {
-  display: inline-block;
-  margin: 48px auto 0;
-  line-height: 0;
-  -webkit-tap-highlight-color: transparent;
-}
-
-body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore-link:focus-visible {
-  outline: 2px solid var(--ink);
-  outline-offset: 3px;
-}
-
-body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore-link img {
-  display: block;
-  width: 172px;
-  height: auto;
-}
-
-body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore-caption {
-  margin: 26px 0 0;
-  font-size: 13px;
-  font-weight: 400;
-  font-style: normal;
-  letter-spacing: 0;
-  line-height: 20px;
-  text-align: center;
-  color: #545450;
-}
-
-body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore-caption .prysm-tm {
-  font-weight: 400;
-  font-style: normal;
-  color: inherit;
+  margin-top: 78px;
 }
 
 body.prysm-body .prysm-page:not(.lifepak-page) {
@@ -2368,7 +2317,7 @@ body.prysm-body .prysm-page:not(.lifepak-page) {
 }
 
 body.prysm-body:has(.prysm-page:not(.lifepak-page)) .events-footer {
-  margin-top: 143px;
+  margin-top: 90px;
 }
 
 /* LifePak. Scoped to this page so Prysm iO, the header, and the footer stay as they are. */
