@@ -2674,6 +2674,19 @@ body.prysm-body:has(.prysm-page:not(.lifepak-page)) .events-footer {
   outline-offset: 3px;
 }
 
+.lifepak-disclaimer {
+  margin: 12px 0 0 14px;
+  max-width: 280px;
+  font-size: 10.5px;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0;
+  line-height: 11px;
+  text-align: left;
+  text-decoration: none;
+  color: #545450;
+}
+
 /* Logged-in longevity page. Scoped so the preview stage stays centered. */
 
 body.longevity-member .stage {
