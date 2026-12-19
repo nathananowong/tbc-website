@@ -2292,8 +2292,70 @@ body.prysm-body .prysm-page:not(.lifepak-page) .prysm-close h2 {
   color: var(--ink);
 }
 
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-healthmaxxing-copy {
+  margin: 30px auto 0;
+  max-width: 360px;
+  font-size: 14.5px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  text-align: center;
+  color: var(--ink);
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-healthmaxxing-copy strong {
+  font-weight: 700;
+}
+
 body.prysm-body .prysm-page:not(.lifepak-page) .prysm-cta {
-  margin-top: 90px;
+  margin-top: 58px;
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore {
+  margin: 104px 40px 0;
+  text-align: center;
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+  text-align: center;
+  color: var(--ink);
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore-link {
+  display: block;
+  width: 272px;
+  max-width: 100%;
+  margin: 52px auto 0;
+  line-height: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore-link:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+body.prysm-body .prysm-page:not(.lifepak-page) .prysm-explore-copy {
+  margin: 30px auto 0;
+  max-width: 340px;
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  text-align: center;
+  color: #55534f;
 }
 
 body.prysm-body .prysm-page:not(.lifepak-page) {
