@@ -2655,6 +2655,25 @@ body.prysm-body:has(.prysm-page:not(.lifepak-page)) .events-footer {
   color: #545450;
 }
 
+/* Clinical study download under the antioxidant network bullets. */
+.lifepak-page .lifepak-anti .lifepak-sources {
+  margin: 44px 8px 8px;
+}
+
+.lifepak-page .lifepak-anti .prysm-tm {
+  font-weight: inherit;
+  font-style: inherit;
+}
+
+.lifepak-page .lifepak-anti .prysm-dl-meta {
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 16px;
+  color: #545450;
+}
+
 .lifepak-page .prysm-cta {
   margin-top: 100px;
 }
