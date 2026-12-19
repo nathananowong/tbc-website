@@ -2706,6 +2706,56 @@ body.prysm-body:has(.prysm-page:not(.lifepak-page)) .events-footer {
   color: #545450;
 }
 
+/* Youthspan cross-link under the LifePak disclaimer. Heading matches Formulated For. */
+.lifepak-amplify {
+  margin-top: 78px;
+  text-align: center;
+}
+
+.lifepak-amplify-link {
+  display: inline-block;
+  margin: 52px auto 0;
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.lifepak-amplify-link:hover,
+.lifepak-amplify-link:active,
+.lifepak-amplify-link:focus {
+  color: inherit;
+  text-decoration: none;
+}
+
+.lifepak-amplify-link:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.lifepak-amplify-link img {
+  display: block;
+  width: 96px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.lifepak-amplify-caption {
+  display: block;
+  margin: 36px auto 0;
+  max-width: 246px;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 17px;
+  text-align: center;
+  color: #545450;
+}
+
+.lifepak-amplify + .prysm-cta {
+  margin-top: 88px;
+}
+
 /* Logged-in longevity page. Scoped so the preview stage stays centered. */
 
 body.longevity-member .stage {
