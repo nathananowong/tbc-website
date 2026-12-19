@@ -2657,7 +2657,7 @@ body.prysm-body:has(.prysm-page:not(.lifepak-page)) .events-footer {
 
 /* Clinical study download under the antioxidant network bullets. */
 .lifepak-page .lifepak-anti .lifepak-sources {
-  margin: 44px 8px 8px;
+  margin: 43px 8px 8px 35px;
 }
 
 .lifepak-page .lifepak-anti .prysm-tm {
