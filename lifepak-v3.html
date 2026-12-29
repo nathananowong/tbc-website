@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LifePak™ · The Biocode Editions</title>
+<meta name="description" content="Nutrition foundation for healthy aging. 33 nutrients for 11 body systems — measured with your Prysm Score.">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:#111;background:#fff;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:520px;margin:0 auto;padding:0 26px}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:3px;font-size:11px;text-transform:uppercase}
+  .grey{color:#a8a8a8}
+  h1{font-size:40px;line-height:1.12;letter-spacing:-.5px;font-weight:700}
+  h2{font-size:33px;line-height:1.15;letter-spacing:-.5px;font-weight:700}
+  p.lead{color:#555;line-height:1.65;font-size:16px}
+  section{padding:52px 0 8px;text-align:center}
+  .step{display:inline-flex;border-radius:999px;overflow:hidden;font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:24px}
+  .step b{background:#111;color:#fff;padding:9px 15px;font-weight:500}
+  .step span{background:#f0f0f0;padding:9px 15px}
+  .card{background:#f7f7f7;border-radius:18px;padding:24px 22px;text-align:left}
+  .btn{display:block;background:#111;color:#fff;font-weight:600;font-size:16px;padding:17px;border-radius:999px;text-decoration:none;text-align:center}
+  .rows{text-align:left;margin-top:28px}
+  .row{display:flex;justify-content:space-between;align-items:center;padding:17px 2px;border-top:1px solid #eee;font-size:16px}
+  .row:last-child{border-bottom:1px solid #eee}
+  .row .n{color:#bbb;font-size:14px}
+  img.full{width:100%;border-radius:18px;display:block;margin:24px 0}
+  .bar{height:13px;background:#e9e9e9;border-radius:999px;position:relative}
+  .bar i{position:absolute;left:0;top:0;height:13px;background:#111;border-radius:999px;display:block}
+  .bar .dot{position:absolute;top:-4px;width:21px;height:21px;border-radius:50%;background:#f26d4d;border:3px solid #fff}
+  header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #f0f0f0;z-index:10}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px}
+  header a{background:#111;color:#fff;padding:8px 16px;border-radius:999px;font-weight:600;font-size:13px;text-decoration:none}
+  .offer{border:1px solid #eee;border-radius:18px;padding:22px;text-align:left}
+  .offer.hot{border:2px solid #111;position:relative}
+  .tag{position:absolute;top:-11px;right:18px;background:#f26d4d;color:#fff;font-size:11px;font-weight:700;padding:3px 12px;border-radius:999px;letter-spacing:1px}
+  .price{font-size:33px;font-weight:700;margin:10px 0}
+  footer{padding:30px 0 60px;text-align:center;color:#666;font-size:14px;line-height:1.8}
+  .fine{color:#bbb;font-size:11px;line-height:1.7;margin-top:24px}
+  a.plain{color:#111}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <span class="mono">LifePak™ · HK$619 <s style="color:#aaa">HK$825</s></span>
+  <a href="https://wa.link/d4eall">Claim on WhatsApp</a>
+</div></header>
+
+<div class="wrap">
+<section style="padding-top:56px">
+  <div class="mono" id="scoreLabel">Your Prysm Score</div>
+  <h1 style="margin:22px 0 12px">Don't just know<br>your score.<br><span class="grey">Improve it.</span></h1>
+  <div class="card" id="scoreCard" style="margin:28px 0;display:none">
+    <div style="display:flex;justify-content:space-between" class="mono"><span style="color:#888">Today</span><span style="color:#888">Next goal</span></div>
+    <div style="display:flex;justify-content:space-between;align-items:baseline;margin:10px 0 16px">
+      <span style="font-size:36px;font-weight:700" id="scoreNow">—</span><span style="color:#ccc">→</span>
+      <span style="font-size:36px;font-weight:700" id="scoreGoal">—</span>
+    </div>
+    <div class="bar"><i id="scoreBar"></i><span class="dot" id="scoreDot"></span></div>
+    <div style="display:flex;justify-content:space-between;margin-top:12px" class="mono">
+      <span style="color:#888" id="zoneNow">—</span><span style="color:#888" id="zoneGoal">—</span>
+    </div>
+  </div>
+  <p class="lead">Nutrition foundation for healthy aging. 33 nutrients for 11 body systems — <span class="grey">cellular resilience for performance, recovery and longevity, proven through measurable biometrics.</span></p>
+  <a class="btn" style="margin:28px 0 10px" href="https://wa.link/d4eall">Claim 25% off — HK$619/box</a>
+  <div class="mono" style="color:#888">HK$20.6/day · within 30 days of scan</div>
+</section>
+
+<section>
+  <span class="step"><b>Step 1</b><span>The Gap</span></span>
+  <h2>Our food is not<br><span class="grey">what it used to be.</span></h2>
+  <p class="lead" style="margin-top:16px">Modern agricultural practices have reduced the nutrient density of today's whole foods — even health-conscious diets can fall short. Late nights, chronic stress, screens, UV rays and city pollution add oxidative load on top.</p>
+  <div class="rows">
+    <div class="row"><span><b>Energy</b></span><span class="n">1</span></div>
+    <div class="row"><span><b>Sleep</b></span><span class="n">2</span></div>
+    <div class="row"><span><b>Immunity</b></span><span class="n">3</span></div>
+    <div class="row"><span><b>Skin</b></span><span class="n">4</span></div>
+    <div class="row"><span><b>Recovery</b></span><span class="n">5</span></div>
+  </div>
+  <p style="color:#888;font-size:13px;margin-top:18px">The impacts are felt, daily.</p>
+</section>
+
+<section>
+  <span class="step"><b>Step 2</b><span>The Protocol</span></span>
+  <h2>One ritual. 60 days.<br><span class="grey">Measured.</span></h2>
+  <div class="card" style="margin:28px 0">
+    <div style="display:flex;justify-content:space-between;align-items:baseline"><span>Day 0 · Scan</span><b id="protoNow">your score</b></div>
+    <div class="bar" style="margin:12px 0 24px"><i id="protoBar1" style="width:31%"></i></div>
+    <div style="display:flex;justify-content:space-between;align-items:baseline"><span>Day 30 · Free rescan</span><b>check</b></div>
+    <div class="bar" style="margin:12px 0 24px"><i style="width:55%;background:#9a9a9a"></i></div>
+    <div style="display:flex;justify-content:space-between;align-items:baseline"><span>Day 60 · Review</span><b id="protoGoal">next goal</b></div>
+    <div class="bar" style="margin:12px 0 4px"><i style="width:75%"></i><span class="dot" style="right:18%"></span></div>
+  </div>
+  <p class="lead">Two packets daily nourish 11 foundational body systems. Month 1 may feel like little — that's honest. Signals build over 30–60 days. <span class="grey">Your rescan shows the uptake.</span></p>
+</section>
+
+<section>
+  <span class="step"><b>Step 3</b><span>Inside the Formula</span></span>
+  <h2>Eat the rainbow,<br><span class="grey">distilled.</span></h2>
+  <p class="lead" style="margin-top:16px">Inspired by the “Eat the Rainbow” philosophy — 20+ bioavailable micronutrients (chelated minerals, all 8 forms of natural vitamin E, time-release vitamin C) with 8 standardized carotenoids &amp; polyphenols.</p>
+  <img class="full" src="images/lifepak-phytonutrients.jpg" alt="Carotenoid and polyphenol rich foods">
+  <div class="rows" style="margin-top:0">
+    <div class="row"><span>Tea Polyphenols</span><span class="n">1</span></div>
+    <div class="row"><span>Beta-Carotene</span><span class="n">2</span></div>
+    <div class="row"><span>Citrus Bioflavonoids</span><span class="n">3</span></div>
+    <div class="row"><span>Proanthocyanidins</span><span class="n">4</span></div>
+    <div class="row"><span>Lutein</span><span class="n">5</span></div>
+    <div class="row"><span>Soy Isoflavones</span><span class="n">6</span></div>
+    <div class="row"><span>Lycopene</span><span class="n">7</span></div>
+    <div class="row"><span>Quercetin</span><span class="n">8</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="mono">3-Layer Antioxidant Network</div>
+  <h2 style="margin:20px 0 6px">Not mega-dose.<br><span class="grey">A network.</span></h2>
+  <img class="full" src="images/lifepak-antioxidant-network.jpg" alt="The antioxidant network">
+  <div class="card" style="padding:8px 22px">
+    <div style="padding:20px 0;border-bottom:1px solid #e9e9e9"><b>Layer 1 · Carotenoids</b><br><span style="color:#666;font-size:15px;line-height:1.65">Beta-carotene, lycopene and lutein embed in cell membranes — the body's outer protective barrier.</span></div>
+    <div style="padding:20px 0;border-bottom:1px solid #e9e9e9"><b>Layer 2 · Vitamin C &amp; E + polyphenols</b><br><span style="color:#666;font-size:15px;line-height:1.65">Vitamin E defends cell-membrane lipids; vitamin C recycles it back into active duty. Five standardized polyphenols reinforce the cycle.</span></div>
+    <div style="padding:20px 0"><b>Layer 3 · Selenium + Manganese + Zinc + Copper</b><br><span style="color:#666;font-size:15px;line-height:1.65">Essential trace minerals that activate your own antioxidant enzymes, GSH-Px and SOD.</span></div>
+  </div>
+  <p style="color:#888;font-size:13px;line-height:1.7;margin-top:20px">Built on antioxidant network science pioneered with Prof. Lester Packer, “Father of Antioxidants” — 40+ networked antioxidants that regenerate one another, calibrated rather than isolated high doses.</p>
+</section>
+
+<section>
+  <div class="mono">Formulated For</div>
+  <h2 style="margin:20px 0 6px">Every decade,<br><span class="grey">covered.</span></h2>
+  <div class="rows">
+    <div class="row" style="align-items:flex-start;gap:18px"><span style="font-size:27px;font-weight:700">20+</span><span style="color:#555;line-height:1.65;font-size:15px"><b style="color:#111">Active high performers.</b> Daily training demands and cellular defense across hybrid training and long runs — verified by Prysm uptake.</span></div>
+    <div class="row" style="align-items:flex-start;gap:18px"><span style="font-size:27px;font-weight:700">30+</span><span style="color:#555;line-height:1.65;font-size:15px"><b style="color:#111">Fast-paced professionals.</b> Offset late nights and urban oxidative stress; vitality and skin health, tracked via your score.</span></div>
+    <div class="row" style="align-items:flex-start;gap:18px"><span style="font-size:27px;font-weight:700">40+</span><span style="color:#555;line-height:1.65;font-size:15px"><b style="color:#111">Longevity-focused leaders.</b> Protect long-term cellular resilience and healthspan, foundation verified on track.</span></div>
+  </div>
+  <p style="color:#888;font-size:13px;line-height:1.7;margin-top:20px">A randomized, double-blind, placebo-controlled study by Dr. Hanjoe Kim of Yonsei University showed LifePak significantly boosted Prysm Scores after eight weeks. <a class="plain" href="docs/yonsei-lifepak-prysm-score.pdf">Read the study</a></p>
+</section>
+
+<section>
+  <div class="mono">Why Pharmanex™</div>
+  <h2 style="margin:20px 0 6px">30 years of<br><span class="grey">scientific legacy.</span></h2>
+  <div class="rows">
+    <div class="row"><span>6S™ Quality Management</span><b>✓</b></div>
+    <div class="row"><span>Olympic supplement partner since</span><b>1998</b></div>
+    <div class="row"><span>LifePak® units sold</span><b>100M+</b></div>
+    <div class="row"><span>No.1 in Hong Kong · Euromonitor</span><b>2023–25</b></div>
+  </div>
+  <p style="color:#888;font-size:13px;line-height:1.7;margin-top:20px">Official Supplement Partner of the Chinese Taipei Olympic Team since 1998. Led by pharmaceutical scientists, with joint research at Stanford, UCLA, Harvard and more; formulations listed in the Physicians' Desk Reference. Sold through practitioner and community trust — without celebrity endorsements.</p>
+</section>
+
+<section>
+  <div class="mono">Start Your Protocol</div>
+  <h2 style="margin:20px 0 28px">Simple to start.<br><span class="grey">Easy to measure.</span></h2>
+  <div style="display:grid;gap:14px">
+    <div class="offer">
+      <div class="mono" style="color:#888">Start · 1 box · 30 days</div>
+      <div class="price">HK$619</div>
+      <span style="color:#666;font-size:14px;line-height:1.65">Rescan at Day 30, then decide. Pickup at Lee Garden, Causeway Bay · shipping HK$40.</span>
+    </div>
+    <div class="offer hot">
+      <span class="tag">RECOMMENDED</span>
+      <div class="mono" style="color:#888">60-Day Protocol · 2 boxes</div>
+      <div class="price">HK$1,238 <span style="font-size:14px;color:#888;font-weight:500">free shipping</span></div>
+      <span style="color:#666;font-size:14px;line-height:1.65">Free rescan · 20% off your next RISE event ticket · 30-day education follow-up. No subscription required to start.</span>
+    </div>
+  </div>
+  <a class="btn" style="margin:26px 0 12px" href="https://wa.link/d4eall">Claim on WhatsApp</a>
+  <div class="mono" style="color:#888">25% off within 30 days of scan</div>
+</section>
+
+<footer>
+  Questions first? Ask Nathan — happy to share more ❤️<br>
+  <a class="plain" href="https://www.instagram.com/thebiocode.hk">@thebiocode.hk</a> · Watch Nutrition 101 in our highlights
+  <p class="fine">Next goal is a goal, not a guarantee. This product is not intended to diagnose, treat or prevent any disease. Prysm iO is not a medical device and should not be used as a substitute for professional medical guidance; individual scores may vary.</p>
+</footer>
+</div>
+
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var score=parseInt(q.get('score'),10);
+  if(!score||score<0||score>1000)return;
+  var zones=[[200,'Red'],[300,'Orange'],[400,'Yellow'],[550,'Green'],[750,'Blue'],[1001,'Purple']];
+  function zone(s){for(var i=0;i<zones.length;i++){if(s<zones[i][0])return zones[i][1];}return 'Purple';}
+  var goal=Math.min(score+100,1000);
+  document.getElementById('scoreLabel').textContent='Your score · '+score+' · '+zone(score);
+  document.getElementById('scoreCard').style.display='block';
+  document.getElementById('scoreNow').textContent=score;
+  document.getElementById('scoreGoal').textContent=goal;
+  document.getElementById('zoneNow').textContent=zone(score);
+  document.getElementById('zoneGoal').textContent=zone(goal)+' · +'+(goal-score);
+  document.getElementById('scoreBar').style.width=(score/10)+'%';
+  document.getElementById('scoreDot').style.left='calc('+(goal/10)+'% - 10px)';
+  document.getElementById('protoNow').textContent=score;
+  document.getElementById('protoGoal').textContent=goal+' goal';
+  document.getElementById('protoBar1').style.width=(score/10)+'%';
+})();
+</script>
+</body>
+</html>
