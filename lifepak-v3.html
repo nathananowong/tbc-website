@@ -230,20 +230,6 @@
 
 <script>
 (function(){
-  var q=new URLSearchParams(location.search);
-  var score=parseInt(q.get('score'),10);
-  if(!score||score<0||score>1000)return;
-  var zones=[[200,'Red'],[300,'Orange'],[400,'Yellow'],[550,'Green'],[750,'Blue'],[1001,'Purple']];
-  function zone(s){for(var i=0;i<zones.length;i++){if(s<zones[i][0])return zones[i][1];}return 'Purple';}
-  var goal=Math.min(score+100,1000);
-  document.getElementById('scoreLabel').textContent='Your score · '+score+' · '+zone(score);
-  document.getElementById('scoreCard').style.display='block';
-  document.getElementById('scoreNow').textContent=score;
-  document.getElementById('scoreGoal').textContent=goal;
-  document.getElementById('zoneNow').textContent=zone(score);
-  document.getElementById('zoneGoal').textContent=zone(goal)+' · +'+(goal-score);
-  document.getElementById('scoreBar').style.width=(score/10)+'%';
-  document.getElementById('scoreDot').style.left='calc('+(goal/10)+'% - 10px)';
 
   var units=document.getElementById('unitsNum');
   if(units&&'IntersectionObserver' in window){
@@ -259,6 +245,21 @@
         requestAnimationFrame(tick);
       }});},{threshold:.4}).observe(document.getElementById('unitsCard'));
   }
+  var q=new URLSearchParams(location.search);
+  var score=parseInt(q.get('score'),10);
+  if(!score||score<0||score>1000)return;
+  var zones=[[200,'Red'],[300,'Orange'],[400,'Yellow'],[550,'Green'],[750,'Blue'],[1001,'Purple']];
+  function zone(s){for(var i=0;i<zones.length;i++){if(s<zones[i][0])return zones[i][1];}return 'Purple';}
+  var goal=Math.min(score+100,1000);
+  document.getElementById('scoreLabel').textContent='Your score · '+score+' · '+zone(score);
+  document.getElementById('scoreCard').style.display='block';
+  document.getElementById('scoreNow').textContent=score;
+  document.getElementById('scoreGoal').textContent=goal;
+  document.getElementById('zoneNow').textContent=zone(score);
+  document.getElementById('zoneGoal').textContent=zone(goal)+' · +'+(goal-score);
+  document.getElementById('scoreBar').style.width=(score/10)+'%';
+  document.getElementById('scoreDot').style.left='calc('+(goal/10)+'% - 10px)';
+
 })();
 </script>
 </body>
