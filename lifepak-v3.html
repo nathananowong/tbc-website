@@ -43,7 +43,7 @@
 <body>
 <header><div class="wrap">
   <span class="mono" style="line-height:1.7">LifePak™<br><s style="color:#aaa">HK$825</s> &nbsp;HK$619</span>
-  <a href="https://wa.link/d4eall">Claim on WhatsApp</a>
+  <a href="https://wa.me/85292352631?text=Hi%20Nathan!%20I%27d%20like%20to%20claim%2025%25%20off%20LifePak.">Claim on WhatsApp</a>
 </div></header>
 
 <div class="wrap">
@@ -214,7 +214,7 @@
       <span style="color:#666;font-size:14px;line-height:1.65">Free rescan · 20% off your next RISE event ticket · 30-day education follow-up. No subscription required to start.</span>
     </div>
   </div>
-  <a class="btn" style="margin:26px 0 12px" href="https://wa.link/d4eall">Claim on WhatsApp</a>
+  <a class="btn" style="margin:26px 0 12px" href="https://wa.me/85292352631?text=Hi%20Nathan!%20I%27d%20like%20to%20claim%2025%25%20off%20LifePak.">Claim on WhatsApp</a>
   <div class="mono" style="color:#888">25% off within 30 days of scan</div>
 </section>
 
@@ -244,6 +244,10 @@
   }
   var q=new URLSearchParams(location.search);
   var score=parseInt(q.get('score'),10);
+  if(score&&score>0&&score<=1000){
+    var msg=encodeURIComponent('Hi Nathan! My Prysm score is '+score+'. I\'d like to claim 25% off LifePak.');
+    document.querySelectorAll('a[href*="wa.me"]').forEach(function(a){a.href='https://wa.me/85292352631?text='+msg;});
+  }
   if(!score||score<0||score>1000)return;
   var zones=[[200,'Red'],[300,'Orange'],[400,'Yellow'],[550,'Green'],[750,'Blue'],[1001,'Purple']];
   function zone(s){for(var i=0;i<zones.length;i++){if(s<zones[i][0])return zones[i][1];}return 'Purple';}
