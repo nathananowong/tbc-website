@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Biocode Editions</title>
+    <meta
+      name="description"
+      content="Where social fitness meets longevity tech"
+    />
+    <link rel="preload" as="image" href="images/home-slideshow/01.jpg" />
+    <link rel="preload" as="image" href="images/brand-tag.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      /* Index v2: cover slideshow, then What's On + footer below. Scoped to this page. */
+      html:has(body.home-v2) { background: var(--paper); }
+      body.home-v2 { background: var(--paper); overflow-x: hidden; overflow-y: auto; }
+      body.home-v2 .home-stage { height: 100svh; }
+      .home-v2 .whats-on { max-width: 440px; margin: 0 auto; }
+      .home-v2 .events-intro { padding-top: 64px; }
+      .home-v2 .events-intro h2 { margin: 0; font-size: 21px; font-weight: 700; font-style: italic; line-height: 1; text-align: center; color: var(--ink); }
+      .home-v2 .events-intro .kicker { font-size: 14px; }
+      .home-v2 .event-grid { margin: 43px 17px 0; }
+      .home-v2 .event-page[hidden] { display: none; }
+      .home-v2 .event-pager {
+        display: flex; justify-content: space-between;
+        margin: 26px 39px 0; font-size: 11px; color: var(--ink);
+      }
+      .home-v2 .event-pager button {
+        border: 0; background: none; padding: 4px 0; cursor: pointer;
+        font: inherit; color: inherit; -webkit-tap-highlight-color: transparent;
+      }
+      .home-v2 .event-pager button[disabled] { opacity: 0.35; cursor: default; }
+      .home-v2 .bring-bioscan { margin: 84px 39px 0; text-align: center; }
+      .home-v2 .bring-bioscan a {
+        font-size: 14px; font-weight: 700; font-style: italic; line-height: 1.35;
+        color: var(--ink); text-decoration: underline; text-underline-offset: 2px;
+      }
+      .home-v2 .events-footer { max-width: 440px; margin: 90px auto 0; }
+    </style>
+
+  </head>
+  <body class="home home-v2">
+    <header class="site-header">
+      <a class="logo" href="index.html"><img src="images/logo-horizontal.png" alt="The Biocode Editions"></a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-panel">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <nav class="nav-panel" id="nav-panel" aria-hidden="true" inert>
+      <div class="nav-top">
+        <a class="logo" href="index.html"><img src="images/logo-horizontal.png" alt="The Biocode Editions"></a>
+        <button class="close-btn" id="close-btn" type="button" aria-label="Close menu">×</button>
+      </div>
+      <ul class="nav-links">
+        <li><a href="events.html">what’s on</a></li>
+        <li><a id="nav-longevity" href="longevity.html">longevity</a></li>
+        <li><a id="nav-cocreate" href="co-create.html">co-create</a></li>
+      </ul>
+    </nav>
+
+    <main class="home-stage">
+      <div class="home-slides" aria-hidden="true">
+        <img class="is-active" src="images/home-slideshow/01.jpg" alt="" width="1080" height="1920" fetchpriority="high" decoding="async">
+        <img src="images/home-slideshow/02.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/03.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/04.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/05.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/06.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/07.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/08.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/09.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/10.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/11.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/12.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/13.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/14.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/15.jpg" alt="" width="1080" height="1920" decoding="async">
+        <img src="images/home-slideshow/16.jpg" alt="" width="1080" height="1920" decoding="async">
+      </div>
+      <div class="home-copy">
+        <h1 class="brand-tag">
+          <img src="images/brand-tag.png" alt="where SOCIAL FITNESS meets LONGEVITY TECH" width="2090" height="1603">
+        </h1>
+      </div>
+    </main>
+
+    <section class="whats-on" id="whats-on">
+      <div class="events-intro">
+        <h2>what’s on</h2>
+        <p class="arrow">
+          <svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true">
+            <path d="M5 0.6v12.6M8.8 9.4 5 14.4 1.2 9.4" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </p>
+        <p class="kicker">connect + transform &nbsp;→&nbsp; live better</p>
+      </div>
+
+      <ul class="event-grid event-page" data-page="1">
+        <li>
+          <a href="https://www.theground.io/events/NTg0" target="_blank" rel="noopener noreferrer">
+            <img src="images/event-fitness-fiesta.jpg" alt="The Fitness Fiesta for All" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.theground.io/events/NjA2" target="_blank" rel="noopener noreferrer">
+            <img src="images/event-matcha.png" alt="Matcha Run Social" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.theground.io/events/NTg3" target="_blank" rel="noopener noreferrer">
+            <img src="images/event-sunset-yoga.png" alt="sunset yoga" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.theground.io/events/NTU0" target="_blank" rel="noopener noreferrer">
+            <img src="images/event-bioscan-run.png" alt="bio-scan run" loading="lazy">
+          </a>
+        </li>
+      </ul>
+
+      <ul class="event-grid event-page" data-page="2" hidden>
+        <li>
+          <a href="https://www.theground.io/events/NTkz" target="_blank" rel="noopener noreferrer">
+            <img src="images/event-pickleball.jpg" alt="Pickleball × Charity Bento Night" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.theground.io/events/NjQ4" target="_blank" rel="noopener noreferrer">
+            <img src="images/event-christmas-reset.jpg" alt="Christmas Reset" loading="lazy">
+          </a>
+        </li>
+      </ul>
+
+      <div class="event-pager">
+        <button type="button" id="event-prev" disabled>&lt; previous page</button>
+        <button type="button" id="event-next">next page &gt;</button>
+      </div>
+
+      <p class="bring-bioscan">
+        <a href="https://wa.link/kyexzr" target="_blank" rel="noopener noreferrer">Bring bio-scan to your events<br>or studio?</a>
+      </p>
+    </section>
+
+<footer class="events-footer">
+      <div class="rule"></div>
+      <p class="about">ABOUT THE BIOCODE EDITIONS</p>
+      <p class="tagline">Where health and business leaders co-create a better world.</p>
+      <p class="tagline">Integrating curated movement, bio-diagnostics, and precision nutrition, we bring longevity science to life — empowering you to live at your best.</p>
+      <a class="ig" href="https://www.instagram.com/thebiocode.hk" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3.15" y="3.15" width="17.7" height="17.7" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="17.15" cy="6.85" r="0.95" fill="currentColor"/>
+        </svg>
+      </a>
+      <p class="copyright">Copyright © 2027 The Biocode Editions</p>
+    </footer>
+
+
+    <script>
+      (function () {
+        var pages = document.querySelectorAll(".event-page");
+        var prev = document.getElementById("event-prev");
+        var next = document.getElementById("event-next");
+        var current = 0;
+        function show(i) {
+          current = Math.max(0, Math.min(pages.length - 1, i));
+          pages.forEach(function (p, idx) { p.hidden = idx !== current; });
+          prev.disabled = current === 0;
+          next.disabled = current === pages.length - 1;
+        }
+        prev.addEventListener("click", function () { show(current - 1); });
+        next.addEventListener("click", function () { show(current + 1); });
+      })();
+    </script>
+
+<script>
+      (function () {
+        var link = document.querySelector("footer.events-footer a.ig");
+        if (!link) return;
+
+        var appUrl = "instagram://user?username=thebiocode.hk";
+        var webUrl = "https://www.instagram.com/thebiocode.hk";
+
+        function prefersApp() {
+          var ua = navigator.userAgent || "";
+          if (/Android|iPhone|iPad|iPod/i.test(ua)) return true;
+          return navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+        }
+
+        link.addEventListener("click", function (event) {
+          if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          if (!prefersApp()) return;
+
+          event.preventDefault();
+
+          var openedAt = Date.now();
+          var timer = window.setTimeout(function () {
+            if (document.hidden || document.visibilityState === "hidden") return;
+            if (Date.now() - openedAt > 2000) return;
+            window.location.href = webUrl;
+          }, 800);
+
+          document.addEventListener("visibilitychange", function onHide() {
+            if (!document.hidden) return;
+            window.clearTimeout(timer);
+            document.removeEventListener("visibilitychange", onHide);
+          });
+
+          window.location.href = appUrl;
+        });
+      })();
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
