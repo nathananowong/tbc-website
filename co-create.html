@@ -37,6 +37,41 @@
       <a class="pill" href="login.html?next=co-create-member.html">login to access</a>
     </main>
 
+    <section style="max-width:520px;margin:0 auto;padding:20px 26px 80px;font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;text-align:left">
+      <h2 style="font-size:33px;line-height:1.15;letter-spacing:-.5px;font-weight:700;color:#111;text-align:center;margin:0">Partner with us.<br><span style="color:#a8a8a8">Start with a conversation.</span></h2>
+      <p style="color:#555;font-size:16px;line-height:1.65;text-align:center;margin:18px 0 32px">Tell us who you are and what you want to build. Submit opens WhatsApp with your answers ready to send.</p>
+      <form id="partner-form">
+        <label style="display:block;font-size:13px;color:#888;margin:0 0 8px">Your name</label>
+        <input id="pf-name" required placeholder="e.g. Kitty Chan" style="width:100%;box-sizing:border-box;padding:14px 16px;border:1px solid #ddd;border-radius:14px;font-size:16px;margin-bottom:20px;background:#fff">
+        <label style="display:block;font-size:13px;color:#888;margin:0 0 8px">I am a</label>
+        <select id="pf-role" style="width:100%;box-sizing:border-box;padding:14px 16px;border:1px solid #ddd;border-radius:14px;font-size:16px;margin-bottom:20px;background:#fff">
+          <option>Health leader</option><option>Business leader</option><option>Studio / gym owner</option><option>Event organiser</option><option>Creator / influencer</option><option>Other</option>
+        </select>
+        <label style="display:block;font-size:13px;color:#888;margin:0 0 8px">I want to</label>
+        <select id="pf-door" style="width:100%;box-sizing:border-box;padding:14px 16px;border:1px solid #ddd;border-radius:14px;font-size:16px;margin-bottom:20px;background:#fff">
+          <option>Build a micro-franchise node</option><option>Bring the bio-scan to my event / studio</option><option>Explore both</option>
+        </select>
+        <label style="display:block;font-size:13px;color:#888;margin:0 0 8px">Your community / audience</label>
+        <input id="pf-community" placeholder="e.g. Run club, 300 members" style="width:100%;box-sizing:border-box;padding:14px 16px;border:1px solid #ddd;border-radius:14px;font-size:16px;margin-bottom:20px;background:#fff">
+        <label style="display:block;font-size:13px;color:#888;margin:0 0 8px">Instagram / website (optional)</label>
+        <input id="pf-link" placeholder="@yourhandle" style="width:100%;box-sizing:border-box;padding:14px 16px;border:1px solid #ddd;border-radius:14px;font-size:16px;margin-bottom:20px;background:#fff">
+        <label style="display:block;font-size:13px;color:#888;margin:0 0 8px">What do you want to co-create?</label>
+        <textarea id="pf-goal" rows="4" placeholder="Your idea, goal, or question…" style="width:100%;box-sizing:border-box;padding:14px 16px;border:1px solid #ddd;border-radius:14px;font-size:16px;margin-bottom:28px;background:#fff;font-family:inherit"></textarea>
+        <button type="submit" style="width:100%;height:52px;border:0;border-radius:999px;background:#111;color:#fff;font-size:16px;font-weight:600;cursor:pointer">Send via WhatsApp</button>
+      </form>
+    </section>
+    <script>
+      document.getElementById('partner-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var v = function (id) { return document.getElementById(id).value.trim(); };
+        var lines = ['Hi Nathan! I want to co-create with TheBiocode.', '', 'Name: ' + v('pf-name'), 'I am a: ' + v('pf-role'), 'I want to: ' + v('pf-door')];
+        if (v('pf-community')) lines.push('Community: ' + v('pf-community'));
+        if (v('pf-link')) lines.push('Instagram/website: ' + v('pf-link'));
+        if (v('pf-goal')) lines.push('Goal: ' + v('pf-goal'));
+        window.open('https://wa.me/85292352631?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+      });
+    </script>
+
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="main.js"></script>
   </body>
