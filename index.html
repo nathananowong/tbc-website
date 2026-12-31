@@ -11,8 +11,32 @@
     <link rel="preload" as="image" href="images/home-slideshow/01.jpg" />
     <link rel="preload" as="image" href="images/brand-tag.png" />
     <link rel="stylesheet" href="styles.css" />
+    <style>
+      /* Index v2: cover slideshow, then What's On + footer below. Scoped to this page. */
+      html:has(body.home-v2) { background: #fff; }
+      body.home-v2 { background: #fff; overflow-x: hidden; overflow-y: auto; }
+      body.home-v2 .home-stage { height: 100svh; }
+      .home-v2 .whats-on { max-width: 440px; margin: 0 auto; }
+      .home-v2 .events-intro { padding-top: 64px; }
+      .home-v2 .events-intro h2 { margin: 0; font-family: "Open Sauce One", sans-serif; font-size: 21px; font-weight: 700; font-style: italic; line-height: 1; letter-spacing: -0.02em; text-align: center; color: var(--ink); }
+      .home-v2 .events-intro .kicker { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 16px; color: #555; line-height: 1.65; }
+      .home-v2 .event-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-top: 43px; -webkit-overflow-scrolling: touch; }
+      .home-v2 .event-track::-webkit-scrollbar { display: none; }
+      .home-v2 .event-grid { margin: 0; padding: 0 17px; flex: 0 0 100%; box-sizing: border-box; scroll-snap-align: start; }
+      .home-v2 .event-page[hidden] { display: none; }
+      .home-v2 .event-pager { display: flex; justify-content: center; gap: 10px; margin: 28px 17px 0; }
+      .home-v2 .event-pager button { width: 48px; height: 48px; border-radius: 50%; border: 1px solid #ddd; background: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; color: #111; -webkit-tap-highlight-color: transparent; padding: 0; }
+      .home-v2 .event-pager button[disabled] { opacity: 0.35; cursor: default; }
+      .home-v2 .bring-bioscan { margin: 84px 39px 0; text-align: center; }
+      .home-v2 .bring-bioscan a {
+        font-size: 14px; font-weight: 700; font-style: italic; line-height: 1.35;
+        color: var(--ink); text-decoration: underline; text-underline-offset: 2px;
+      }
+      .home-v2 .events-footer { max-width: 440px; margin: 90px auto 0; }
+    </style>
+
   </head>
-  <body class="home">
+  <body class="home home-v2">
     <header class="site-header">
       <a class="logo" href="index.html"><img src="images/logo-horizontal.png" alt="The Biocode Editions"></a>
       <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-panel">
@@ -28,8 +52,6 @@
         <button class="close-btn" id="close-btn" type="button" aria-label="Close menu">×</button>
       </div>
       <ul class="nav-links">
-        <li><a href="events.html">what’s on</a></li>
-        <li><a id="nav-longevity" href="longevity.html">longevity</a></li>
         <li><a id="nav-cocreate" href="co-create.html">co-create</a></li>
       </ul>
     </nav>
@@ -59,6 +81,127 @@
         </h1>
       </div>
     </main>
+
+    <section class="whats-on" id="whats-on">
+      <div class="events-intro">
+        <h2>what’s on</h2>
+        <p class="arrow">
+          <svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true">
+            <path d="M5 0.6v12.6M8.8 9.4 5 14.4 1.2 9.4" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </p>
+        <p class="kicker">social fitness + bio-scans</p>
+      </div>
+
+      <div class="event-track" id="event-track">
+      <ul class="event-grid event-page" data-page="1">
+        <li>
+          <a href="https://www.theground.io/events/NTkz" target="_blank" rel="noopener noreferrer">
+            <img src="images/event-pickleball.jpg" alt="Pickleball × Charity Bento Night" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.theground.io/events/NjQ4" target="_blank" rel="noopener noreferrer">
+            <img src="images/event-christmas-reset.jpg" alt="Christmas Reset" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.theground.io/events/NTg0" target="_blank" rel="noopener noreferrer">
+            <img src="images/event-fitness-fiesta.jpg" alt="The Fitness Fiesta for All" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.theground.io/events/NjA2" target="_blank" rel="noopener noreferrer">
+            <img src="images/event-matcha.png" alt="Matcha Run Social" loading="lazy">
+          </a>
+        </li>
+      </ul>
+
+      <ul class="event-grid event-page" data-page="2">
+        <li>
+          <a href="https://www.theground.io/events/NTg3" target="_blank" rel="noopener noreferrer">
+            <img src="images/event-sunset-yoga.png" alt="sunset yoga" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.theground.io/events/NTU0" target="_blank" rel="noopener noreferrer">
+            <img src="images/event-bioscan-run.png" alt="bio-scan run" loading="lazy">
+          </a>
+        </li>
+      </ul>
+      </div>
+
+      <div class="event-pager">
+        <button type="button" id="event-prev" aria-label="Previous events" disabled><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" id="event-next" aria-label="More events"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </section>
+
+<footer class="events-footer" style="margin-top:44px;text-align:center;padding:0 26px;box-sizing:border-box;max-width:520px;margin-left:auto;margin-right:auto;font-family:-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,sans-serif">
+      <div class="rule"></div>
+      <div style="padding-top:80px;text-align:center">
+        <a href="index.html"><img src="images/logo-horizontal.png" alt="The Biocode Editions" style="width:199px;max-width:80%;display:block;margin:0 auto;filter:invert(1)"></a>
+        <p style="color:#888;font-size:13px;line-height:1.7;margin:28px 0 0">Where health and business leaders co-create a better world.</p>
+        <p style="color:#888;font-size:13px;line-height:1.7;margin:14px 0 0">Integrating curated movement, bio-analytics, and precision nutrition, we bring longevity science to life — empowering you to live at your best.</p>
+        <div style="text-align:center;margin-top:34px"><a class="ig" style="margin-top:0" href="https://www.instagram.com/thebiocode.hk" target="_blank" rel="noopener noreferrer" aria-label="Instagram @thebiocode.hk"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.8"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="#111" stroke="none"/></svg></a></div>
+        <p style="text-align:center;color:#888;font-size:13px;line-height:1.7;margin:26px 0 0">Copyright © 2027 The Biocode Editions</p>
+      </div>
+    </footer>
+
+
+    <script>
+      (function () {
+        var track = document.getElementById("event-track");
+        var prev = document.getElementById("event-prev");
+        var next = document.getElementById("event-next");
+        function update() {
+          prev.disabled = track.scrollLeft <= 4;
+          next.disabled = track.scrollLeft >= track.scrollWidth - track.clientWidth - 4;
+        }
+        prev.addEventListener("click", function () { track.scrollBy({ left: -track.clientWidth, behavior: "smooth" }); });
+        next.addEventListener("click", function () { track.scrollBy({ left: track.clientWidth, behavior: "smooth" }); });
+        track.addEventListener("scroll", update, { passive: true });
+        update();
+      })();
+    </script>
+
+<script>
+      (function () {
+        var link = document.querySelector("footer.events-footer a.ig");
+        if (!link) return;
+
+        var appUrl = "instagram://user?username=thebiocode.hk";
+        var webUrl = "https://www.instagram.com/thebiocode.hk";
+
+        function prefersApp() {
+          var ua = navigator.userAgent || "";
+          if (/Android|iPhone|iPad|iPod/i.test(ua)) return true;
+          return navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+        }
+
+        link.addEventListener("click", function (event) {
+          if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          if (!prefersApp()) return;
+
+          event.preventDefault();
+
+          var openedAt = Date.now();
+          var timer = window.setTimeout(function () {
+            if (document.hidden || document.visibilityState === "hidden") return;
+            if (Date.now() - openedAt > 2000) return;
+            window.location.href = webUrl;
+          }, 800);
+
+          document.addEventListener("visibilitychange", function onHide() {
+            if (!document.hidden) return;
+            window.clearTimeout(timer);
+            document.removeEventListener("visibilitychange", onHide);
+          });
+
+          window.location.href = appUrl;
+        });
+      })();
+    </script>
 
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="main.js"></script>
