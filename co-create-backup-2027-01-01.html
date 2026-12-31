@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Co-create · The Biocode Editions</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html"><img src="images/logo-horizontal.png" alt="The Biocode Editions"></a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-panel">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <nav class="nav-panel" id="nav-panel" aria-hidden="true" inert>
+      <div class="nav-top">
+        <a class="logo" href="index.html"><img src="images/logo-horizontal.png" alt="The Biocode Editions"></a>
+        <button class="close-btn" id="close-btn" type="button" aria-label="Close menu">×</button>
+      </div>
+      <ul class="nav-links">
+        <li><a id="nav-cocreate" href="co-create.html">co-create</a></li>
+      </ul>
+    </nav>
+
+    <main class="stage">
+      <h1>co-create</h1>
+      <p class="arrow">
+        <svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true">
+          <path d="M5 15.4V2.8M1.2 6.6 5 1.6 8.8 6.6" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </p>
+      <p class="lede">health leaders&nbsp;&nbsp;+&nbsp;&nbsp;business leaders</p>
+      <a class="pill" href="login.html?next=co-create-member.html">login to access</a>
+    </main>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
