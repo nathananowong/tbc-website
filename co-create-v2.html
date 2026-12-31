@@ -46,6 +46,8 @@
         <input id="pf-community" required placeholder="e.g. Run club, 300 members" style="width:100%;box-sizing:border-box;height:50px;padding:0 16px;border:1px solid #f7f7f7;border-radius:12px;font-size:16px;margin-bottom:31px;background:#f7f7f7">
         <label style="display:block;font-size:15px;color:#888;margin:0 0 6px;line-height:1">Instagram / website</label>
         <input id="pf-link" required placeholder="@yourhandle" style="width:100%;box-sizing:border-box;height:50px;padding:0 16px;border:1px solid #f7f7f7;border-radius:12px;font-size:16px;margin-bottom:31px;background:#f7f7f7">
+        <label style="display:block;font-size:15px;color:#888;margin:0 0 6px;line-height:1">Referred by</label>
+        <input id="pf-refer" required placeholder="Name — or Nil if none" style="width:100%;box-sizing:border-box;height:50px;padding:0 16px;border:1px solid #f7f7f7;border-radius:12px;font-size:16px;margin-bottom:31px;background:#f7f7f7">
         <label style="display:block;font-size:15px;color:#888;margin:0 0 6px;line-height:1">Share more about you</label>
         <textarea id="pf-goal" required rows="4" placeholder="Your passion, interests, ideas, or goals…" style="width:100%;box-sizing:border-box;padding:16px;border:1px solid #f7f7f7;border-radius:12px;font-size:16px;margin-bottom:31px;background:#f7f7f7;font-family:inherit"></textarea>
         <button type="submit" style="width:100%;height:52px;border:0;border-radius:999px;background:#111;color:#fff;font-size:16px;font-weight:600;cursor:pointer">Send via WhatsApp</button>
@@ -59,6 +61,7 @@
         var lines = ['Hi Nathan! I want to co-create with TheBiocode.', '', 'Name: ' + v('pf-name'), 'I am a: ' + v('pf-role'), 'I want to: ' + v('pf-door')];
         if (v('pf-community')) lines.push('Community: ' + v('pf-community'));
         if (v('pf-link')) lines.push('Instagram/website: ' + v('pf-link'));
+        if (v('pf-goal')) lines.push('Referred by: ' + v('pf-refer'));
         if (v('pf-goal')) lines.push('Goal: ' + v('pf-goal'));
         window.open('https://wa.me/85292352631?text=' + encodeURIComponent(lines.join('\n')), '_blank');
       });
