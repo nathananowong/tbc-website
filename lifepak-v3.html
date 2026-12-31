@@ -251,11 +251,6 @@ summary::-webkit-details-marker{display:none}
       <span style="color:#666;font-size:14px;line-height:1.65">Free rescan · 20% off your next RISE event ticket · 30-day education follow-up. No subscription required to start.</span>
     </div>
   </div>
-  <div class="card" id="unitsCard" style="margin:26px 0 0;text-align:left">
-    <div class="mono" style="color:#888">LifePak™ units sold globally</div>
-    <div id="unitsNum" style="font-size:44px;font-weight:700;letter-spacing:-1px;margin:14px 0 18px">0</div>
-    <div class="bar" style="height:5px"><i id="unitsBar" style="height:5px;width:0;background:#bbb;transition:width 2.2s cubic-bezier(.22,1,.36,1)"></i><span id="unitsDot" style="position:absolute;top:-4px;left:0;width:13px;height:13px;border-radius:50%;background:#111;border:2px solid #fff;transition:left 2.2s cubic-bezier(.22,1,.36,1)"></span></div>
-  </div>
   <a class="btn" style="margin:18px 0 12px" href="https://wa.me/85292352631?text=Hi%20Nathan!%20I%27d%20like%20to%20claim%2025%25%20off%20LifePak.">Claim on WhatsApp • $20.6/day</a>
 </section>
 
@@ -316,20 +311,6 @@ summary::-webkit-details-marker{display:none}
 <script>
 (function(){
 
-  var units=document.getElementById('unitsNum');
-  if(units&&'IntersectionObserver' in window){
-    var done=false;
-    new IntersectionObserver(function(es){es.forEach(function(e){
-      if(e.isIntersecting&&!done){done=true;
-        document.getElementById('unitsBar').style.width='82%';
-        document.getElementById('unitsDot').style.left='calc(82% - 6px)';
-        var t0=null;
-        function tick(t){if(!t0)t0=t;var k=Math.min((t-t0)/2200,1);var v=Math.round(100000000*(1-Math.pow(1-k,3)));
-          units.textContent=v.toLocaleString('en-US')+(k===1?'+':'');
-          if(k<1)requestAnimationFrame(tick);}
-        requestAnimationFrame(tick);
-      }});},{threshold:.4}).observe(document.getElementById('unitsCard'));
-  }
   var q=new URLSearchParams(location.search);
   var score=parseInt(q.get('score'),10);
   if(score&&score>0&&score<=1000){
