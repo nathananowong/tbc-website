@@ -23,10 +23,10 @@
       .home-v2 .event-grid { margin: 43px 17px 0; }
       .home-v2 .event-page[hidden] { display: none; }
       .home-v2 .event-pager {
-        display: flex; justify-content: space-between;
-        margin: 26px 39px 0; font-size: 16px; font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; color: var(--ink);
+        display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px;
+        margin: 26px 17px 0; font-size: 16px; font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; color: var(--ink);
       }
-      .home-v2 .event-pager button { white-space: nowrap;
+      .home-v2 .event-pager button { white-space: nowrap; text-align: center;
         border: 0; background: none; padding: 4px 0; cursor: pointer;
         font: inherit; color: inherit; -webkit-tap-highlight-color: transparent;
       }
